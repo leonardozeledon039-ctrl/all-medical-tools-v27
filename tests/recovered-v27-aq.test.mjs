@@ -7,7 +7,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createRequire} from 'node:module';
 const dir=mkdtempSync(join(tmpdir(),'amt-AQ-'));
-execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dir,'src/calculators/recoveredV27AQ.ts']),{stdio:'inherit',timeout:45000});
+execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dir,'src/calculators/recoveredV27AQ.ts']),{stdio:'pipe',timeout:45000});
 writeFileSync(join(dir,'package.json'),'{'+'"type":"commonjs"}');
 const require=createRequire(join(dir,'entry.cjs'));
 const {RECOVERED_V27_AQ,calculateRecoveredV27AQ:calc}=require(join(dir,'recoveredV27AQ.js'));
