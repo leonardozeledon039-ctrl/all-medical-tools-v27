@@ -278,7 +278,7 @@ export const GestationalAgeCalculator: React.FC = () => {
   });
   const [cycleDays, setCycleDays] = useState<number>(28);
 
-  const result = calculateGestationalAgeByLMP(lmpDate, cycleDays);
+  const result = calculateGestationalAgeByLMP(lmpDate);
 
   return (
     <div id="gestational-age-view" className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-6">
