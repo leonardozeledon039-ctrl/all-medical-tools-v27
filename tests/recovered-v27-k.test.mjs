@@ -1,4 +1,4 @@
-import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
+import {isolatedTscCommand,isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
@@ -9,7 +9,7 @@ import {createRequire} from 'node:module';
 const root=dirname(dirname(fileURLToPath(import.meta.url)));
 const folder=mkdtempSync('/tmp/amt-v27-k-');
 process.on('exit',()=>rmSync(folder,{force:true,recursive:true}));
-execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',folder,'src/calculators/expandedV27.ts']),{cwd:root});
+execFileSync(...isolatedTscCommand(isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',folder,'src/calculators/expandedV27.ts'])),{cwd:root});
 writeFileSync(join(folder,'package.json'),'{"type":"commonjs"}');
 const {EXPANDED_V27,calculateExpanded}=createRequire(import.meta.url)(join(folder,'expandedV27.js'));
 function data(slug,overrides={}){return Object.fromEntries(EXPANDED_V27[slug].inputs.map(x=>[x.key,overrides[x.key]??(x.options?.[0].value??x.min??0)]));}

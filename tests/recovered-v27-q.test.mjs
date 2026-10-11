@@ -1,10 +1,10 @@
-import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
+import {isolatedTscCommand,isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
 import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';
 const root=dirname(dirname(fileURLToPath(import.meta.url))),dst=mkdtempSync('/tmp/amt-v27-q-');
 process.on('exit',()=>rmSync(dst,{force:true,recursive:true}));
-execFileSync('tsc',isolatedTscArgs(['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts']),{cwd:root,timeout:30000});
+execFileSync(...isolatedTscCommand(isolatedTscArgs(['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts'])),{cwd:root,timeout:30000});
 writeFileSync(join(dst,'package.json'),' {"type":"commonjs"} ');
 const {calculateExpanded}=createRequire(import.meta.url)(join(dst,'expandedV27.js'));
 const slug='apache-ii-emergencia-quirurgica';

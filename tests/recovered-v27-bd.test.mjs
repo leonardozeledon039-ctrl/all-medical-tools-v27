@@ -1,4 +1,4 @@
-import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
+import {isolatedTscCommand,isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
@@ -7,7 +7,7 @@ import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {createRequire} from 'node:module';
 const dir=mkdtempSync(join(tmpdir(),'amt-bd-'));
-try {execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dir,'src/calculators/expandedV27.ts']),{timeout:45000,stdio:'pipe'});writeFileSync(join(dir,'package.json'),'\u007b"type":"commonjs"\u007d');}
+try {execFileSync(...isolatedTscCommand(isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dir,'src/calculators/expandedV27.ts'])),{timeout:45000,stdio:'pipe'});writeFileSync(join(dir,'package.json'),'\u007b"type":"commonjs"\u007d');}
 catch(e){rmSync(dir,{recursive:true,force:true});throw e;}
 const {EXPANDED_V27,calculateExpanded:run}=createRequire(join(dir,'entry.cjs'))(join(dir,'expandedV27.js'));
 process.on('exit',()=>rmSync(dir,{recursive:true,force:true}));

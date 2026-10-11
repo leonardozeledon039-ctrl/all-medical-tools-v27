@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {adaptIsolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
@@ -14,4 +15,10 @@ test('TS6 uses Node16 module and resolution with ignoreConfig', () => {
 test('TS6 leaves already-compatible Node16 flags unchanged', () => {
   const result = adaptIsolatedTscArgs(['--ignoreConfig','--module','Node16','--moduleResolution','Node16'], 6);
   assert.equal(result.filter(x => x === '--ignoreConfig').length, 1);
+});
+
+test('isolated compiler never silently uses global tsc', () => {
+  const helper = readFileSync(new URL('../scripts/isolated-tsc-args.mjs', import.meta.url), 'utf8');
+  assert.match(helper, /node_modules\/typescript\/bin\/tsc/);
+  assert.match(helper, /existsSync\(localTsc\)/);
 });

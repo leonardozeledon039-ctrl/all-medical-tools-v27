@@ -1,4 +1,4 @@
-import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
+import {isolatedTscCommand,isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
@@ -7,7 +7,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createRequire} from 'node:module';
 const tmp=mkdtempSync(join(tmpdir(),'amt-bb-'));
-try{execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',tmp,'src/calculators/expandedV27.ts']),{timeout:60000});writeFileSync(join(tmp,'package.json'),'{"type":"commonjs"}');}catch(e){rmSync(tmp,{recursive:true,force:true});throw e;}
+try{execFileSync(...isolatedTscCommand(isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',tmp,'src/calculators/expandedV27.ts'])),{timeout:60000});writeFileSync(join(tmp,'package.json'),'{"type":"commonjs"}');}catch(e){rmSync(tmp,{recursive:true,force:true});throw e;}
 const {EXPANDED_V27,calculateExpanded:run}=createRequire(join(tmp,'entry.cjs'))(join(tmp,'expandedV27.js'));
 process.on('exit',()=>rmSync(tmp,{recursive:true,force:true}));
 const chicago='clasificacion-chicago-motilidad-esofagica',caprini='score-caprini-tromboprofilaxis-quirurgica',crash='score-crash-toxicidad-quimioterapia';

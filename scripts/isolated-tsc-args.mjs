@@ -1,4 +1,15 @@
 import {execFileSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {resolve,dirname} from 'node:path';
+
+const localTsc = resolve(dirname(fileURLToPath(import.meta.url)), '../node_modules/typescript/bin/tsc');
+// Always use the project-pinned compiler, never a global tsc on the CI runner.
+export function isolatedTscCommand(args) {
+  if (!existsSync(localTsc)) throw new Error('Falta TypeScript local: instala dependencias con bun install --frozen-lockfile antes de ejecutar pruebas.');
+  return [process.execPath, [localTsc, ...args]];
+}
+
 
 /** Adapt isolated CommonJS calculator builds to the installed TypeScript major. */
 export function adaptIsolatedTscArgs(args, major) {
@@ -21,7 +32,8 @@ export function adaptIsolatedTscArgs(args, major) {
 let compilerMajor;
 export function isolatedTscArgs(args) {
   if (compilerMajor === undefined) {
-    const version = execFileSync('tsc', ['--version'], {encoding: 'utf8'}).trim();
+    const [command, argv] = isolatedTscCommand(['--version']);
+    const version = execFileSync(command, argv, {encoding: 'utf8'}).trim();
     const match = /^Version\s+(\d+)\./.exec(version);
     if (!match) throw new Error(`Cannot identify TypeScript version: ${version}`);
     compilerMajor = Number(match[1]);

@@ -1,10 +1,10 @@
-import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
+import {isolatedTscCommand,isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
 import {dirname,join} from 'node:path';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';
 const root=dirname(dirname(fileURLToPath(import.meta.url)));const dest=mkdtempSync('/tmp/amt-lm-');
 process.on('exit',()=>rmSync(dest,{recursive:true,force:true}));
-execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',dest,'src/calculators/expandedV27.ts']),{cwd:root,timeout:30000});
+execFileSync(...isolatedTscCommand(isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',dest,'src/calculators/expandedV27.ts'])),{cwd:root,timeout:30000});
 writeFileSync(join(dest,'package.json'),'{"type":"commonjs"}');const {calculateExpanded:compute,EXPANDED_V27:spec}=createRequire(import.meta.url)(join(dest,'expandedV27.js'));
 const inputs=(slug,change={})=>Object.fromEntries(spec[slug].inputs.map(f=>[f.key,change[f.key]??(f.options?.[0].value??f.min??0)]));
 const run=(slug,change,value)=>test(slug+JSON.stringify(change),()=>assert.equal(compute(slug,inputs(slug,change)).value,value));
