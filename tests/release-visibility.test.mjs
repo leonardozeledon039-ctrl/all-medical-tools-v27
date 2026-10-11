@@ -15,8 +15,9 @@ test('fallback is never advertised as available or validated',()=>{
  const routeAudit=JSON.parse(read('reports/v27-routing-audit.json'));
  assert.equal(fallback,routeAudit.genericFallback);
  for(const file of ['src/components/HomeDashboard.tsx','src/components/CategoryView.tsx','src/components/GlobalSearchModal.tsx']){
-  assert.match(read(file),/hasSpecificInterface/);
+  assert.match(read(file),/isReleaseCandidate/, `${file} must filter out suspended and fallback tools`);
  }
+ assert.match(read('src/data/availability.ts'),/hasSpecificInterface\(slug\) && !heldClinicalSlugs\.has\(slug\)/);
  assert.doesNotMatch(read('src/components/Footer.tsx'),/calculadoras validadas|Herramientas activas/);
 });
 test('no approved SEO URLs without documented individual audit',()=>{

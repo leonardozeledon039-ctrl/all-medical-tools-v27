@@ -1,3 +1,4 @@
+import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {existsSync,mkdtempSync,rmSync,writeFileSync} from 'node:fs';
@@ -9,7 +10,7 @@ import {pathToFileURL} from 'node:url';
 const dir=mkdtempSync(join(tmpdir(),'amt-v27-ap-'));
 let mod;
 try {
- execFileSync('tsc',['--target','ES2022','--module','commonjs','--skipLibCheck','--outDir',dir,'src/calculators/recoveredV27AP.ts'],{timeout:40000,stdio:'pipe'});
+ execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--skipLibCheck','--outDir',dir,'src/calculators/recoveredV27AP.ts']),{timeout:40000,stdio:'pipe'});
  writeFileSync(join(dir,'package.json'),'{"type":"commonjs"}');
  const require=createRequire(pathToFileURL(join(dir,'entry.cjs')));
  mod=require(join(dir,'recoveredV27AP.js'));

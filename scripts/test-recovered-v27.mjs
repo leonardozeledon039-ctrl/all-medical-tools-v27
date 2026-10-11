@@ -1,3 +1,4 @@
+import {isolatedTscArgs} from './isolated-tsc-args.mjs';
 /** Test 57 V27 recovered engines without needing React/Vite/npm install.
  * tsc transpiles only our three dependency-free modules to a temporary CJS folder.
  */
@@ -13,7 +14,7 @@ const root=dirname(dirname(fileURLToPath(import.meta.url)));
 const work=mkdtempSync(join(tmpdir(),'amt-v27-engine-'));
 const rel=['src/calculators/expandedV27.ts','src/calculators/recoveredV27B.ts','src/calculators/recoveredV27C.ts','src/calculators/recoveredV27D.ts','src/calculators/recoveredV27E.ts','src/calculators/recoveredV27F.ts','src/calculators/recoveredV27G.ts','src/calculators/recoveredV27H.ts'];
 try {
- execFileSync('tsc',['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',work,...rel],{cwd:root,stdio:'pipe'});
+ execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',work,...rel]),{cwd:root,stdio:'pipe'});
  writeFileSync(join(work,'package.json'),'{"type":"commonjs"}');
  const require=createRequire(pathToFileURL(join(work,'entry.cjs')));
  const main=require(join(work,'expandedV27.js'));

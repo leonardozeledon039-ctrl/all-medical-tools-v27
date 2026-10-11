@@ -1,3 +1,4 @@
+import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -8,7 +9,7 @@ import { createRequire } from 'node:module';
 const root=dirname(dirname(fileURLToPath(import.meta.url)));
 const dst=mkdtempSync('/tmp/amt-v27-r-');
 process.on('exit',()=>rmSync(dst,{recursive:true,force:true}));
-execFileSync('tsc',['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts'],{cwd:root,timeout:30000});
+execFileSync('tsc',isolatedTscArgs(['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts']),{cwd:root,timeout:30000});
 writeFileSync(join(dst,'package.json'),'{"type":"commonjs"}');
 const {calculateExpanded,EXPANDED_V27}=createRequire(import.meta.url)(join(dst,'expandedV27.js'));
 const cases=[

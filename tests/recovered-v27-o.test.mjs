@@ -1,3 +1,4 @@
+import {isolatedTscArgs} from '../scripts/isolated-tsc-args.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
@@ -8,7 +9,7 @@ import {createRequire} from 'node:module';
 const root=dirname(dirname(fileURLToPath(import.meta.url)));
 const tmp=mkdtempSync('/tmp/amt-v27-o-');
 process.on('exit',()=>rmSync(tmp,{force:true,recursive:true}));
-execFileSync('tsc',['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',tmp,'src/calculators/expandedV27.ts'],{cwd:root,timeout:40000});
+execFileSync('tsc',isolatedTscArgs(['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',tmp,'src/calculators/expandedV27.ts']),{cwd:root,timeout:40000});
 writeFileSync(join(tmp,'package.json'),' {"type":"commonjs"} ');
 const {calculateExpanded,EXPANDED_V27}=createRequire(import.meta.url)(join(tmp,'expandedV27.js'));
 const s={d:'score-detsky-riesgo-cardiaco',l:'sledai-2k-actividad-lupus',h:'score-sartorius-hidradenitis-supurativa',f:'riesgo-fractura-corticoides-giop',p:'calculo-potencia-estadistica-post-hoc'};
