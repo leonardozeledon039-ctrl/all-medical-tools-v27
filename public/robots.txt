@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://allmedicaltools.com/sitemap.xml
+Sitemap: https://all-medical-tools-v27.pages.dev/sitemap.xml
