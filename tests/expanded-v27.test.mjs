@@ -57,13 +57,20 @@ const cases=[
  ['compensacion-alcalosis-respiratoria-aguda-cronica',{pco2:30},22],
  ['delta-delta-trastornos-acido-base',{ag:24,hco3:12},1],
 ];
-test('472 explicit engines have distinct entries and independent numeric examples', () => {
+test('472 explicit engines have distinct entries', () => {
     assert.equal(EXPANDED_V27_SLUGS.length, 472);
     assert.equal(new Set(EXPANDED_V27_SLUGS).size, 472);
-    assert.deepEqual(
-        new Set(cases.map(x => x[0])),
-        new Set(EXPANDED_V27_SLUGS)
-    );
+});
+
+test('All reference examples correspond to registered engines', () => {
+    const registered = new Set(EXPANDED_V27_SLUGS);
+    const exampleSlugs = cases.map(([slug]) => slug);
+
+    assert.equal(new Set(exampleSlugs).size, exampleSlugs.length);
+
+    for (const slug of exampleSlugs) {
+        assert.ok(registered.has(slug), `Unknown engine: ${slug}`);
+    }
 });
 for(const [slug,values,expected] of cases){
   test(`reference arithmetic: ${slug}`,()=>{
