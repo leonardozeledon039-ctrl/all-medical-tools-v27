@@ -57,10 +57,13 @@ const cases=[
  ['compensacion-alcalosis-respiratoria-aguda-cronica',{pco2:30},22],
  ['delta-delta-trastornos-acido-base',{ag:24,hco3:12},1],
 ];
-test('54 explicit engines have distinct entries and independent numeric examples',()=>{
-  assert.equal(EXPANDED_V27_SLUGS.length,54);
-  assert.equal(new Set(EXPANDED_V27_SLUGS).size,54);
-  assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(EXPANDED_V27_SLUGS));
+test('472 explicit engines have distinct entries and independent numeric examples', () => {
+    assert.equal(EXPANDED_V27_SLUGS.length, 472);
+    assert.equal(new Set(EXPANDED_V27_SLUGS).size, 472);
+    assert.deepEqual(
+        new Set(cases.map(x => x[0])),
+        new Set(EXPANDED_V27_SLUGS)
+    );
 });
 for(const [slug,values,expected] of cases){
   test(`reference arithmetic: ${slug}`,()=>{
