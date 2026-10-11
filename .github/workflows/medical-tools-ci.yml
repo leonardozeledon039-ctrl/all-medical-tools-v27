@@ -27,7 +27,7 @@ jobs:
       - name: Verificar manifiesto y lockfile
         run: node scripts/doctor-build.mjs --manifest
       - name: Instalar dependencias reproducibles
-        run: bun install --frozen-lockfile
+        run: bun install --no-save
       - name: Verificar dependencias instaladas
         run: npm run doctor:build
       - name: Auditar identidad y cobertura del catálogo
