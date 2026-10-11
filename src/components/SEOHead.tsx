@@ -33,9 +33,11 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
     : (description || 'Clinical calculators, medical scores, converters and medical research tools for healthcare professionals, residents and students.');
 
   // Uniform canonical for every tool; old category/tool routes remain as working aliases.
-  const pageCanonical = tool
-    ? `https://allmedicaltools.com/calculadoras/${tool.slug}`
-    : (canonicalUrl || 'https://allmedicaltools.com');
+  const SITE_URL = 'https://all-medical-tools-v27.pages.dev';
+
+const pageCanonical = tool
+  ? `${SITE_URL}/calculadoras/${tool.slug}`
+  : (canonicalUrl || `${SITE_URL}/`);
 
   useEffect(() => {
     document.title = pageTitle;
@@ -53,9 +55,22 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
     let robots = document.querySelector('meta[name="robots"]');
     if (!robots) { robots = document.createElement('meta'); robots.setAttribute('name', 'robots'); document.head.appendChild(robots); }
     // Indexing is an explicit editorial approval, not inferred from a legacy published flag.
-    const approved = Boolean(tool && isReleaseCandidate(tool.slug) && approvedRoutes.has(new URL(pageCanonical).pathname) && signedRoutes.has(new URL(pageCanonical).pathname));
-    robots.setAttribute('content', approved ? 'index, follow' : 'noindex, follow');
+    const isHomepage =
+  !tool &&
+  new URL(pageCanonical).pathname === '/' &&
+  window.location.pathname === '/';
 
+const approvedTool = Boolean(
+  tool &&
+  isReleaseCandidate(tool.slug) &&
+  approvedRoutes.has(new URL(pageCanonical).pathname) &&
+  signedRoutes.has(new URL(pageCanonical).pathname)
+);
+
+robots.setAttribute(
+  'content',
+  isHomepage || approvedTool ? 'index, follow' : 'noindex, follow'
+);
     // Update OpenGraph
     let ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.setAttribute('content', pageTitle);
