@@ -1,0 +1,11 @@
+{
+  "notice": "Cobertura de código NO equivale a seguridad o certificación clínica.",
+  "registered": 800,
+  "structurallyConnected": 737,
+  "explicitEngines": 472,
+  "olderComponents": 265,
+  "pendingEngine": 63,
+  "clinicallyApproved": 0,
+  "indexable": 0,
+  "unreviewed": 800
+}

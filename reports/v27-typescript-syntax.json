@@ -1,0 +1,6 @@
+{
+  "checkedFiles": 144,
+  "parseErrors": 0,
+  "errors": [],
+  "limitations": "TypeScript parse only; not typechecking or Vite build"
+}

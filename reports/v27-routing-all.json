@@ -1,0 +1,6402 @@
+[
+  {
+    "id": "tool-amt-043",
+    "slug": "diuresis-24-horas",
+    "componentId": "RenalUrine24h",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-045",
+    "slug": "balance-hidrico-acumulado",
+    "componentId": "RenalBalanceCumulative",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-050",
+    "slug": "cambio-porcentual-creatinina",
+    "componentId": "RenalCreatinineChange",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-063",
+    "slug": "brecha-anionica-urinaria",
+    "componentId": "RenalUAG",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-064",
+    "slug": "relacion-albumina-creatinina-urinaria",
+    "componentId": "RenalACR",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-065",
+    "slug": "relacion-proteina-creatinina-urinaria",
+    "componentId": "RenalUPCR",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-imc",
+    "slug": "imc",
+    "componentId": "imc-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-peso-ideal",
+    "slug": "peso-ideal",
+    "componentId": "ideal-weight-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-bsa",
+    "slug": "superficie-corporal-bsa",
+    "componentId": "bsa-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-bmr-tdee",
+    "slug": "gasto-energetico-basal",
+    "componentId": "bmr-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-waist-hip",
+    "slug": "indice-cintura-cadera",
+    "componentId": "waist-hip-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-sodium-corrected-glucose",
+    "slug": "sodio-corregido-hiperglucemia",
+    "componentId": "corrected-sodium-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-anion-gap",
+    "slug": "anion-gap",
+    "componentId": "anion-gap-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-serum-osmolality",
+    "slug": "osmolaridad-serica",
+    "componentId": "osmolality-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-corrected-calcium",
+    "slug": "calcio-corregido-albumina",
+    "componentId": "corrected-calcium-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-mentzer-index",
+    "slug": "indice-mentzer",
+    "componentId": "mentzer-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-ganzoni-iron",
+    "slug": "deficit-hierro-ganzoni",
+    "componentId": "ganzoni-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-anc",
+    "slug": "anc-neutrofilos-absolutos",
+    "componentId": "anc-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-diuresis-horaria",
+    "slug": "calculadora-diuresis",
+    "componentId": "DiuresisCalculator",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-balance-hidrico",
+    "slug": "calculadora-balance-hidrico",
+    "componentId": "FluidBalanceCalculator",
+    "status": "draft",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-cockcroft-gault",
+    "slug": "cockcroft-gault",
+    "componentId": "cockcroft-gault-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-ckd-epi",
+    "slug": "tfg-ckd-epi",
+    "componentId": "ckd-epi-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-schwartz-pediatric",
+    "slug": "schwartz-pediatrica",
+    "componentId": "schwartz-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-fena",
+    "slug": "fena",
+    "componentId": "fena-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-feurea",
+    "slug": "feurea",
+    "componentId": "feurea-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-free-water-deficit",
+    "slug": "deficit-agua-libre",
+    "componentId": "free-water-deficit-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-cha2ds2-vasc",
+    "slug": "cha2ds2-vasc",
+    "componentId": "cha2ds2-vasc-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-has-bled",
+    "slug": "has-bled",
+    "componentId": "has-bled-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-qt-corrected",
+    "slug": "qt-corregido",
+    "componentId": "qtc-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-map",
+    "slug": "presion-arterial-media",
+    "componentId": "map-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-shock-index",
+    "slug": "shock-index",
+    "componentId": "shock-index-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-curb65",
+    "slug": "curb-65",
+    "componentId": "curb65-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-aa-gradient",
+    "slug": "gradiente-a-a",
+    "componentId": "aa-gradient-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-rox-index",
+    "slug": "indice-rox",
+    "componentId": "rox-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-tidal-volume-pbw",
+    "slug": "volumen-corriente-peso-ideal",
+    "componentId": "tidal-volume-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-gcs",
+    "slug": "glasgow-coma-scale",
+    "componentId": "gcs-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-abcd2",
+    "slug": "abcd2",
+    "componentId": "abcd2-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-qsofa",
+    "slug": "qsofa",
+    "componentId": "qsofa-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-sirs",
+    "slug": "sirs",
+    "componentId": "sirs-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-sofa",
+    "slug": "sofa",
+    "componentId": "sofa-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-child-pugh",
+    "slug": "child-pugh",
+    "componentId": "child-pugh-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-meld-na",
+    "slug": "meld-na",
+    "componentId": "meld-na-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-fib4",
+    "slug": "fib-4",
+    "componentId": "fib4-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-glasgow-blatchford",
+    "slug": "glasgow-blatchford",
+    "componentId": "glasgow-blatchford-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-alvarado",
+    "slug": "alvarado",
+    "componentId": "alvarado-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-wells-pe",
+    "slug": "wells-tep",
+    "componentId": "wells-pe-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-wells-dvt",
+    "slug": "wells-tvp",
+    "componentId": "wells-dvt-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-rcri-lee",
+    "slug": "rcri-lee",
+    "componentId": "rcri-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-stop-bang",
+    "slug": "stop-bang",
+    "componentId": "stop-bang-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-phq9",
+    "slug": "phq-9",
+    "componentId": "phq9-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-gad7",
+    "slug": "gad-7",
+    "componentId": "gad7-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-apgar",
+    "slug": "apgar",
+    "componentId": "apgar-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-silverman-andersen",
+    "slug": "silverman-andersen",
+    "componentId": "silverman-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-pediatric-dosing",
+    "slug": "dosis-pediatrica-peso",
+    "componentId": "pediatric-dosing-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-gestational-age-lmp",
+    "slug": "edad-gestacional-fum",
+    "componentId": "gestational-age-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-bishop-score",
+    "slug": "bishop-score",
+    "componentId": "bishop-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-dose-by-weight",
+    "slug": "dosis-por-peso",
+    "componentId": "weight-dosing-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-iv-infusion-rate",
+    "slug": "velocidad-infusion-iv",
+    "componentId": "iv-infusion-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-steroid-conversion",
+    "slug": "conversion-corticosteroides",
+    "componentId": "steroid-converter",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-gasometry-analyzer",
+    "slug": "analizador-gasometria",
+    "componentId": "gasometry-analyzer",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-lab-converters-hub",
+    "slug": "conversor-unidades-laboratorio",
+    "componentId": "lab-converters-hub",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-matrix-2x2-diagnostics",
+    "slug": "tabla-2x2-diagnostica",
+    "componentId": "diagnostic-2x2-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-sample-size",
+    "slug": "tamano-muestra",
+    "componentId": "sample-size-calculator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-student-flashcards",
+    "slug": "flashcards-medicas",
+    "componentId": "student-flashcards",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-clinical-cases",
+    "slug": "generador-casos-clinicos",
+    "componentId": "clinical-cases-simulator",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-exam-questions",
+    "slug": "generador-preguntas-examen",
+    "componentId": "exam-questions-bank",
+    "status": "published",
+    "file": "toolsRegistry.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-598",
+    "slug": "indice-balthazar-ctsi-pancreatitis",
+    "componentId": "indice-balthazar-ctsi-pancreatitis",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-599",
+    "slug": "mctsi-pancreatitis-mortele",
+    "componentId": "mctsi-pancreatitis-mortele",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-600",
+    "slug": "haps-score-pancreatitis-leve",
+    "componentId": "haps-score-pancreatitis-leve",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-601",
+    "slug": "criterios-forrest-ulcera-peptica",
+    "componentId": "criterios-forrest-ulcera-peptica",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-602",
+    "slug": "criterios-roma-iv-intestino-irritable",
+    "componentId": "criterios-roma-iv-intestino-irritable",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-603",
+    "slug": "escala-bristol-heces",
+    "componentId": "escala-bristol-heces",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-604",
+    "slug": "tiempo-transito-colonico-marcadores",
+    "componentId": "tiempo-transito-colonico-marcadores",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-605",
+    "slug": "brecha-osmotica-fecal",
+    "componentId": "brecha-osmotica-fecal",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-606",
+    "slug": "calprotectina-fecal-interpretacion",
+    "componentId": "calprotectina-fecal-interpretacion",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-607",
+    "slug": "score-eckardt-acalasia",
+    "componentId": "score-eckardt-acalasia",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-608",
+    "slug": "clasificacion-chicago-motilidad-esofagica",
+    "componentId": "clasificacion-chicago-motilidad-esofagica",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-609",
+    "slug": "clasificacion-los-angeles-esofagitis",
+    "componentId": "clasificacion-los-angeles-esofagitis",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-610",
+    "slug": "criterios-praga-esofago-barrett",
+    "componentId": "criterios-praga-esofago-barrett",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-611",
+    "slug": "indice-demeester-phmetria-esofagica",
+    "componentId": "indice-demeester-phmetria-esofagica",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-612",
+    "slug": "timed-barium-esophagogram-acalasia",
+    "componentId": "timed-barium-esophagogram-acalasia",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-613",
+    "slug": "score-pas-apendicitis-pediatrica",
+    "componentId": "score-pas-apendicitis-pediatrica",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-614",
+    "slug": "score-ripasa-apendicitis",
+    "componentId": "score-ripasa-apendicitis",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-615",
+    "slug": "score-kess-estrenimiento",
+    "componentId": "score-kess-estrenimiento",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-616",
+    "slug": "requerimientos-fistula-alto-gasto",
+    "componentId": "requerimientos-fistula-alto-gasto",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-617",
+    "slug": "score-meld-3-actualizado",
+    "componentId": "score-meld-3-actualizado",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-618",
+    "slug": "score-peld-trasplante-pediatrico",
+    "componentId": "score-peld-trasplante-pediatrico",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-619",
+    "slug": "albi-grade-hepatocarcinoma",
+    "componentId": "albi-grade-hepatocarcinoma",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-620",
+    "slug": "palbi-grade-hipertension-portal",
+    "componentId": "palbi-grade-hipertension-portal",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-621",
+    "slug": "apri-indice-fibrosis-hepatica",
+    "componentId": "apri-indice-fibrosis-hepatica",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-622",
+    "slug": "nafld-fibrosis-score",
+    "componentId": "nafld-fibrosis-score",
+    "status": "needs-review",
+    "file": "batch10_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-623",
+    "slug": "criterios-baveno-vii-cirrosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-624",
+    "slug": "maddrey-discriminante-hepatitis-alcoholica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-625",
+    "slug": "gahs-score-hepatitis-alcoholica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-626",
+    "slug": "score-abic-hepatitis-alcoholica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-627",
+    "slug": "modelo-lille-respuesta-corticoides",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-628",
+    "slug": "gasa-gradiente-albumina-ascitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-629",
+    "slug": "criterios-pbe-peritonitis-bacteriana",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-630",
+    "slug": "criterios-west-haven-encefalopatia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-631",
+    "slug": "criterios-hrs-aki-sindrome-hepatorrenal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-632",
+    "slug": "fib4-ajustado-edad-geriatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-633",
+    "slug": "score-clif-c-aclf-insuficiencia-hepatica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-634",
+    "slug": "score-clif-c-ad-cirrosis-descompensada",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-635",
+    "slug": "criterios-kings-college-falla-hepatica-aguda",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-636",
+    "slug": "bclc-carcinoma-hepatocelular",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-637",
+    "slug": "criterios-milan-hepatocarcinoma-trasplante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-638",
+    "slug": "criterios-ucsf-hepatocarcinoma-trasplante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-639",
+    "slug": "score-phoenix-sepsis-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-640",
+    "slug": "score-pitt-bacteriemia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-641",
+    "slug": "score-mascc-neutropenia-febril",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-642",
+    "slug": "score-cisne-neutropenia-febril",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-643",
+    "slug": "vancomicina-auc24-cim",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-644",
+    "slug": "nomograma-hartford-aminoglucosidos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-645",
+    "slug": "dosificacion-daptomicina-renal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-646",
+    "slug": "colistina-conversion-ui-mg-cba",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-647",
+    "slug": "score-lrinec-fascitis-necrotizante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch11_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-648",
+    "slug": "score-clostridioides-difficile-idsa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-649",
+    "slug": "sofa-componentes-individuales",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-650",
+    "slug": "score-crb-65-atencion-primaria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-651",
+    "slug": "criterios-kocher-artritis-septica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-652",
+    "slug": "criterios-newman-artritis-septica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-653",
+    "slug": "score-meds-sepsis-urgencias",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-654",
+    "slug": "aminoglucosidos-peso-ajustado-obesidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-655",
+    "slug": "profilaxis-antibiotica-quirurgica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-656",
+    "slug": "cied-infection-risk-score",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-657",
+    "slug": "score-pronostico-meningitis-bacteriana",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-658",
+    "slug": "cociente-glucosa-lcr-sangre",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-659",
+    "slug": "lactato-lcr-meningitis-bacteriana",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-660",
+    "slug": "sospecha-tuberculosis-pulmonar",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-661",
+    "slug": "clasificacion-dengue-oms",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-662",
+    "slug": "rehidratacion-dengue-signos-alarma",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-663",
+    "slug": "gravedad-pneumocystis-jirovecii",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-664",
+    "slug": "score-prediccion-recurrencia-cdi",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-665",
+    "slug": "marcador-mhladr-inmunoparalisis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-666",
+    "slug": "prediccion-bacteriemia-itu-febril",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-667",
+    "slug": "riesgo-pseudomonas-bronquiectasias",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-668",
+    "slug": "candida-score-paciente-critico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-669",
+    "slug": "indice-colonizacion-candida-pittet",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-670",
+    "slug": "aciclovir-dosificacion-encefalitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-671",
+    "slug": "riesgo-neumonia-aspiracion-marik",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-672",
+    "slug": "surviving-sepsis-bundle-1-hora",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch12_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-673",
+    "slug": "tiempo-antibiotico-shock-septico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-674",
+    "slug": "prediccion-enterobacterias-carbapenemasas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-675",
+    "slug": "clasificacion-eron-celulitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-676",
+    "slug": "toxicidad-anfotericina-b",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-677",
+    "slug": "score-4ts-trombocitopenia-heparina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-678",
+    "slug": "score-padua-tromboembolismo-medico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-679",
+    "slug": "score-caprini-tromboprofilaxis-quirurgica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-680",
+    "slug": "score-improve-vte-riesgo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-681",
+    "slug": "score-improve-sangrado-medico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-682",
+    "slug": "incremento-corregido-plaquetas-cci",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-683",
+    "slug": "volumen-sanguineo-total-nadler",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-684",
+    "slug": "volumen-sanguineo-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-685",
+    "slug": "volumen-transfusion-hematies-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-686",
+    "slug": "saturacion-transferrina-tsat",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-687",
+    "slug": "indice-green-king-talasemia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-688",
+    "slug": "indice-srivastava-microcitosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-689",
+    "slug": "indice-shine-lal-talasemia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-690",
+    "slug": "indice-produccion-reticulocitaria-rpi",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-691",
+    "slug": "recuento-absoluto-linfocitos-alc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-692",
+    "slug": "recuento-absoluto-eosinofilos-aec",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-693",
+    "slug": "score-ipss-r-mielodisplasia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-694",
+    "slug": "score-dipss-mielofibrosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-695",
+    "slug": "mipi-score-linfoma-celulas-manto",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-696",
+    "slug": "score-ips-hasenclever-hodgkin",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-697",
+    "slug": "flipi-score-linfoma-folicular",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch13_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-698",
+    "slug": "ipi-score-linfoma-dlbcl",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-699",
+    "slug": "r-ipi-linfoma-difuso-rituximab",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-700",
+    "slug": "dosis-factor-viii-ix-hemofilia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-701",
+    "slug": "test-mezcla-ttpa-anticoagulante-lupico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-702",
+    "slug": "criterios-sap-sindrome-antifosfolipido",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-703",
+    "slug": "escala-sangrado-pti-itp",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-704",
+    "slug": "recuento-absoluto-reticulocitos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-705",
+    "slug": "sobrecarga-hierro-quelacion",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-706",
+    "slug": "score-plasmic-ptt-adamts13",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-707",
+    "slug": "criterios-slim-crab-mieloma-multiple",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-708",
+    "slug": "r-iss-mieloma-multiple",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-709",
+    "slug": "conversion-hba1c-glucosa-promedio-eag",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-710",
+    "slug": "homa-ir-resistencia-insulina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-711",
+    "slug": "homa-beta-funcion-pancreatica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-712",
+    "slug": "indice-quicki-sensibilidad-insulina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-713",
+    "slug": "dosis-total-diaria-insulina-basal-bolo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-714",
+    "slug": "ratio-insulina-carbohidratos-icr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-715",
+    "slug": "factor-sensibilidad-insulina-isf",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-716",
+    "slug": "bolo-corrector-insulina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-717",
+    "slug": "osmolaridad-efectiva-shh",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-718",
+    "slug": "criterios-gravedad-cetoacidosis-diabetica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-719",
+    "slug": "potasio-corregido-cetoacidosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-720",
+    "slug": "escala-burch-wartofsky-tormenta-tiroidea",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-721",
+    "slug": "criterios-akamizu-tormenta-tiroidea",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-722",
+    "slug": "indice-tiroxina-libre-fti",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch14_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-723",
+    "slug": "calcio-corregido-payne",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-724",
+    "slug": "calcio-ionico-corregido-ph",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-725",
+    "slug": "cortisol-libre-urinario-multiplo-lsn",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-726",
+    "slug": "test-supresion-dexametasona-1mg",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-727",
+    "slug": "frax-riesgo-fractura-osteoporosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-728",
+    "slug": "t-score-z-score-densitometria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-729",
+    "slug": "umbral-tubular-renal-glucosa-tmg",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-730",
+    "slug": "score-findrisc-diabetes",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-731",
+    "slug": "dosis-levotiroxina-peso-etiologia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-732",
+    "slug": "levotiroxina-embarazo-ajuste",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-733",
+    "slug": "titulacion-insulina-basal-treat-to-target",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-734",
+    "slug": "metricas-cgm-tir-tar-tbr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-735",
+    "slug": "variabilidad-glucemica-cv",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-736",
+    "slug": "mifflin-st-jeor-tmb",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-737",
+    "slug": "katch-mcardle-masa-magra",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-738",
+    "slug": "conversion-glucosa-mgdl-mmol",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-739",
+    "slug": "conversion-hba1c-ngsp-ifcc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-740",
+    "slug": "score-clarke-hipoglucemia-no-percibida",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-741",
+    "slug": "relacion-insulina-glucosa-insulinoma",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-742",
+    "slug": "indice-disposicional-celulas-beta",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-743",
+    "slug": "score-ballard-edad-gestacional",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-744",
+    "slug": "curvas-fenton-prematuros",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-745",
+    "slug": "holliday-segar-liquidos-pediatricos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-746",
+    "slug": "requerimientos-electrolitos-pediatricos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-747",
+    "slug": "deshidratacion-oms-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch15_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-748",
+    "slug": "escala-deshidratacion-cds-goldman",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-749",
+    "slug": "nomograma-bhutani-ictericia-neonatal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-750",
+    "slug": "umbrales-fototerapia-aap-2022",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-751",
+    "slug": "percentiles-presion-arterial-pediatrica-aap",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-752",
+    "slug": "score-pram-asma-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-753",
+    "slug": "score-wood-downes-ferres-bronquiolitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-754",
+    "slug": "score-wang-bronquiolitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-755",
+    "slug": "score-westley-crup-laringitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-756",
+    "slug": "diametro-tubo-endotraqueal-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-757",
+    "slug": "energia-desfibrilacion-pediatrica-pals",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-758",
+    "slug": "adrenalina-rcp-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-759",
+    "slug": "bolo-liquidos-urgencias-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-760",
+    "slug": "gasto-energetico-schofield-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-761",
+    "slug": "parkland-pediatrico-con-mantenimiento",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-762",
+    "slug": "score-taussig-crup",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-763",
+    "slug": "score-cas-asma-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-764",
+    "slug": "imc-pediatrico-z-score",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-765",
+    "slug": "talla-diana-blanco-familiar",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-766",
+    "slug": "velocidad-crecimiento-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-767",
+    "slug": "score-finnegan-abstinencia-neonatal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-768",
+    "slug": "score-snappe-ii-uci-neonatal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-769",
+    "slug": "score-crib-ii-prematuros",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-770",
+    "slug": "flujo-metabolico-glucosa-neonatal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-771",
+    "slug": "exanguinotransfusion-neonatal-doble-volumen",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-772",
+    "slug": "score-risc-neumonia-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch16_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-773",
+    "slug": "deficit-agua-hipernatremia-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-774",
+    "slug": "score-pews-alerta-temprana-pediatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-775",
+    "slug": "score-pops-triage-pediatrico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-776",
+    "slug": "criterios-caird-artritis-septica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-777",
+    "slug": "escala-yale-observacion-lactante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-778",
+    "slug": "criterios-rochester-fiebre-lactante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-779",
+    "slug": "criterios-philadelphia-fiebre-lactante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-780",
+    "slug": "dosificacion-antitermicos-pediatricos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-781",
+    "slug": "edad-gestacional-crl-ecografia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-782",
+    "slug": "peso-fetal-estimado-hadlock",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-783",
+    "slug": "peso-fetal-estimado-shepherd",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-784",
+    "slug": "doppler-arteria-umbilical-sd",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-785",
+    "slug": "cociente-cerebro-placentario-cpr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-786",
+    "slug": "perfil-biofisico-manning-bpp",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-787",
+    "slug": "perfil-biofisico-modificado",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-788",
+    "slug": "indice-liquido-amniotico-ila-phelan",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-789",
+    "slug": "modelo-fullpiers-preeclampsia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-790",
+    "slug": "modelo-minipiers-preeclampsia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-791",
+    "slug": "criterios-acog-preeclampsia-severidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-792",
+    "slug": "protocolo-sulfato-magnesio-zuspan",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-793",
+    "slug": "criterios-iadpsg-diabetes-gestacional",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-794",
+    "slug": "criterios-carpenter-coustan-diabetes",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-795",
+    "slug": "escala-depresion-posparto-edimburgo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-796",
+    "slug": "score-flamm-geiger-vbac",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-797",
+    "slug": "modelo-grobman-vbac-tolac",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch17_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-798",
+    "slug": "menopause-rating-scale-mrs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-799",
+    "slug": "ganancia-peso-gestacional-iom",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-800",
+    "slug": "regla-parikh-wahl-fpp",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-801",
+    "slug": "dosis-gammaglobulina-anti-d",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-802",
+    "slug": "test-kleihauer-betke-sangre-fetal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-803",
+    "slug": "doppler-arterias-uterinas-primer-trimestre",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-804",
+    "slug": "score-malinas-parto-inminente",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-805",
+    "slug": "criterios-spiegelberg-ectopico-ovarico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-806",
+    "slug": "cinetica-beta-hcg-embarazo-ectopico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-807",
+    "slug": "criterios-metotrexato-ectopico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-808",
+    "slug": "clasificacion-figo-cancer-cervix",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-809",
+    "slug": "figo-palm-coein-sangrado-uterino",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-810",
+    "slug": "reglas-iota-tumores-ovaricos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-811",
+    "slug": "rmi-indice-riesgo-malignidad-ovario",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-812",
+    "slug": "algoritmo-roma-cancer-ovario",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-813",
+    "slug": "acido-folico-preconcepcional-dosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-814",
+    "slug": "score-ferriman-gallwey-hirsutismo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-815",
+    "slug": "clasificacion-estado-fisico-asa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-816",
+    "slug": "score-possum-morbimortalidad-quirurgica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-817",
+    "slug": "p-possum-mortalidad-quirurgica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-818",
+    "slug": "score-ariscat-complicaciones-pulmonares",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-819",
+    "slug": "score-gupta-mica-riesgo-cardiaco",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-820",
+    "slug": "surgical-apgar-score-sas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-821",
+    "slug": "clasificacion-mallampati-modificada",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-822",
+    "slug": "clasificacion-cormack-lehane",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch18_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-823",
+    "slug": "upper-lip-bite-test-ulbt",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-824",
+    "slug": "score-apfel-nvpo-ponv",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-825",
+    "slug": "score-koivuranta-nvpo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-826",
+    "slug": "clasificacion-heridas-quirurgicas-cdc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-827",
+    "slug": "score-aldrete-modificado-pacu",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-828",
+    "slug": "score-padss-cirugia-ambulatoria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-829",
+    "slug": "clasificacion-clavien-dindo-complicaciones",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-830",
+    "slug": "indice-cci-complicaciones-quirurgicas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-831",
+    "slug": "tiempo-ayuno-preoperatorio-asa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-832",
+    "slug": "score-tromboembolismo-cirugia-bariatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-833",
+    "slug": "margenes-quirurgicos-r0-r1-r2",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-834",
+    "slug": "score-hinchey-diverticulitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-835",
+    "slug": "clasificacion-csendes-fistulas-digestivas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-836",
+    "slug": "criterios-fukuoka-ipmn-pancreas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-837",
+    "slug": "apache-ii-emergencia-quirurgica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-838",
+    "slug": "dosis-maxima-anestesicos-locales",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-839",
+    "slug": "rescate-lipidico-last-anestesicos-locales",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-840",
+    "slug": "indice-biespectral-bis-anestesia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-841",
+    "slug": "presion-perfusion-abdominal-app",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-842",
+    "slug": "grados-hipertension-intraabdominal-wsacs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-843",
+    "slug": "perdida-sanguinea-permisible-abl",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-844",
+    "slug": "score-goldman-riesgo-cardiaco",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-845",
+    "slug": "score-detsky-riesgo-cardiaco",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-846",
+    "slug": "colecistectomia-dificil-score-g10",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-847",
+    "slug": "criterios-tokio-colecistitis-aguda",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch19_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-373",
+    "slug": "score-timi-stemi",
+    "componentId": "score-timi-stemi",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-374",
+    "slug": "score-timi-nstemi",
+    "componentId": "score-timi-nstemi",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-375",
+    "slug": "score-grace-2-coronario",
+    "componentId": "score-grace-2-coronario",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-376",
+    "slug": "riesgo-ascvd-10-anos",
+    "componentId": "riesgo-ascvd-10-anos",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-377",
+    "slug": "score2-riesgo-cardiovascular",
+    "componentId": "score2-riesgo-cardiovascular",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-378",
+    "slug": "score2-op-adultos-mayores",
+    "componentId": "score2-op-adultos-mayores",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-379",
+    "slug": "riesgo-framingham-coronario",
+    "componentId": "riesgo-framingham-coronario",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-380",
+    "slug": "heart-score-dolor-toracico",
+    "componentId": "heart-score-dolor-toracico",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-381",
+    "slug": "heart-pathway-urgencias",
+    "componentId": "heart-pathway-urgencias",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-382",
+    "slug": "score-edacs-dolor-toracico",
+    "componentId": "score-edacs-dolor-toracico",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-383",
+    "slug": "clasificacion-funcional-nyha",
+    "componentId": "clasificacion-funcional-nyha",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-384",
+    "slug": "estadios-insuficiencia-cardiaca-acc-aha",
+    "componentId": "estadios-insuficiencia-cardiaca-acc-aha",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-385",
+    "slug": "score-maggic-insuficiencia-cardiaca",
+    "componentId": "score-maggic-insuficiencia-cardiaca",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-386",
+    "slug": "h2fpef-score-hfpef",
+    "componentId": "h2fpef-score-hfpef",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-387",
+    "slug": "hfa-peff-algoritmo-hfpef",
+    "componentId": "hfa-peff-algoritmo-hfpef",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-388",
+    "slug": "duke-treadmill-score",
+    "componentId": "duke-treadmill-score",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-389",
+    "slug": "probabilidad-diamond-forrester",
+    "componentId": "probabilidad-diamond-forrester",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-390",
+    "slug": "dasi-duke-activity-status",
+    "componentId": "dasi-duke-activity-status",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-391",
+    "slug": "criterios-sgarbossa-bcri",
+    "componentId": "criterios-sgarbossa-bcri",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-392",
+    "slug": "sgarbossa-smith-modificado",
+    "componentId": "sgarbossa-smith-modificado",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-393",
+    "slug": "pesi-embolismo-pulmonar",
+    "componentId": "pesi-embolismo-pulmonar",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-394",
+    "slug": "spesi-simplificado-tep",
+    "componentId": "spesi-simplificado-tep",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-395",
+    "slug": "escala-ginebra-revisada-tep",
+    "componentId": "escala-ginebra-revisada-tep",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-396",
+    "slug": "regla-perc-exclusion-tep",
+    "componentId": "regla-perc-exclusion-tep",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-397",
+    "slug": "dapt-score-antiagregacion-dual",
+    "componentId": "dapt-score-antiagregacion-dual",
+    "status": "needs-review",
+    "file": "batch1_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-848",
+    "slug": "criterios-tokio-colangitis-aguda",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-849",
+    "slug": "clasificacion-aast-trauma-hepatico-esplenico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-850",
+    "slug": "escala-ecog-performance-status",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-851",
+    "slug": "escala-karnofsky-kps",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-852",
+    "slug": "palliative-performance-scale-pps",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-853",
+    "slug": "palliative-prognostic-score-pap",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-854",
+    "slug": "palliative-prognostic-index-ppi",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-855",
+    "slug": "esas-r-sintomas-paliativos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-856",
+    "slug": "conversor-opioides-mme-morfina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-857",
+    "slug": "formula-calvert-carboplatino-auc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-858",
+    "slug": "superficie-corporal-quimioterapia-tope",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-859",
+    "slug": "score-khorana-trombosis-cancer",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-860",
+    "slug": "score-imdc-heng-cancer-renal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-861",
+    "slug": "score-motzer-mskcc-cancer-renal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-862",
+    "slug": "criterios-recist-1-1-tumores-solidos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-863",
+    "slug": "criterios-cairo-bishop-lisis-tumoral",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-864",
+    "slug": "rescate-opioides-dolor-irruptivo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-865",
+    "slug": "conversion-morfina-oral-sc-iv",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-866",
+    "slug": "obstruccion-intestinal-maligna-paliativa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-867",
+    "slug": "cuestionario-g8-oncologia-geriatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-868",
+    "slug": "score-carg-toxicidad-quimioterapia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-869",
+    "slug": "score-crash-toxicidad-quimioterapia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-870",
+    "slug": "indice-neutrofilo-linfocito-nlr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-871",
+    "slug": "indice-plaqueta-linfocito-plr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-872",
+    "slug": "indice-pronostico-nutricional-pni",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch20_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-873",
+    "slug": "score-mgps-inflamacion-cancer",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-874",
+    "slug": "brief-pain-inventory-bpi",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-875",
+    "slug": "escala-abbey-dolor-demencia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-876",
+    "slug": "escala-painad-dolor-demencia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-877",
+    "slug": "escala-mucositis-oral-oms",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-878",
+    "slug": "criterios-ctcae-neuropatia-quimioterapia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-879",
+    "slug": "score-gpa-metastasis-cerebrales",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-880",
+    "slug": "score-ds-gpa-especifico-tumor",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-881",
+    "slug": "score-compresion-medular-maligna",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-882",
+    "slug": "das28-vsg-artritis-reumatoide",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-883",
+    "slug": "das28-pcr-artritis-reumatoide",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-884",
+    "slug": "cdai-artritis-reumatoide",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-885",
+    "slug": "sdai-artritis-reumatoide",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-886",
+    "slug": "criterios-acr-eular-artritis-reumatoide",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-887",
+    "slug": "sledai-2k-actividad-lupus",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-888",
+    "slug": "criterios-slicc-2012-lupus",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-889",
+    "slug": "criterios-eular-acr-2019-lupus",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-890",
+    "slug": "basdai-espondilitis-anquilosante",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-891",
+    "slug": "basfi-funcional-espondilitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-892",
+    "slug": "asdas-pcr-espondiloartritis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-893",
+    "slug": "criterios-caspar-artritis-psoriasica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-894",
+    "slug": "bvas-v3-vasculitis-sistemica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-895",
+    "slug": "five-factor-score-ffs-vasculitis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-896",
+    "slug": "criterios-icbd-enfermedad-behcet",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-897",
+    "slug": "criterios-acr-eular-gota-2015",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch21_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-898",
+    "slug": "criterios-sjogren-primario-2016",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-899",
+    "slug": "criterios-esclerodermia-esclerosis-sistemica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-900",
+    "slug": "cdasi-dermatomiositis-cutanea",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-901",
+    "slug": "criterios-miositis-inflamatoria-eular",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-902",
+    "slug": "criterios-polimialgia-reumatica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-903",
+    "slug": "criterios-arteritis-celulas-gigantes",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-904",
+    "slug": "criterios-acr-2010-fibromialgia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-905",
+    "slug": "sdi-slicc-acr-dano-lupus",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-906",
+    "slug": "rapid3-artritis-reumatoide",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-907",
+    "slug": "haq-di-cuestionario-discapacidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-908",
+    "slug": "criterios-asas-espondiloartritis-axial",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-909",
+    "slug": "riesgo-fractura-corticoides-giop",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-910",
+    "slug": "audit-completo-alcohol-oms",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-911",
+    "slug": "audit-c-consumo-alcohol",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-912",
+    "slug": "escala-ciwa-ar-abstinencia-alcohol",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-913",
+    "slug": "cuestionario-cage-alcohol",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-914",
+    "slug": "escala-cows-abstinencia-opiaceos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-915",
+    "slug": "escala-sows-subjetiva-opiaceos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-916",
+    "slug": "columbia-suicide-c-ssrs-cribado",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-917",
+    "slug": "escala-sad-persons-suicidio",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-918",
+    "slug": "sad-persons-modificado",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-919",
+    "slug": "cuestionario-mdq-trastorno-bipolar",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-920",
+    "slug": "escala-mania-young-ymrs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-921",
+    "slug": "escala-depresion-madrs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-922",
+    "slug": "inventario-depresion-beck-bdi-ii",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch22_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-923",
+    "slug": "escala-ansiedad-hamilton-ham-a",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-924",
+    "slug": "escala-panss-esquizofrenia-resumen",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-925",
+    "slug": "escala-aims-discinesia-tardia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-926",
+    "slug": "indice-severidad-insomnio-isi",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-927",
+    "slug": "escala-ansiedad-social-liebowitz-lsas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-928",
+    "slug": "escala-y-bocs-toc-obsesiones",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-929",
+    "slug": "escala-dts-estres-postraumatico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-930",
+    "slug": "asrs-v1-tdah-adultos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-931",
+    "slug": "escala-impulsividad-barratt-bis11",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-932",
+    "slug": "sindrome-neuroleptico-maligno-gravedad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-933",
+    "slug": "criterios-hunter-sindrome-serotoninergico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-934",
+    "slug": "ajuste-farmacos-intervalos-aclaramiento",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-935",
+    "slug": "dosis-carga-mantenimiento-farmacocinetica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-936",
+    "slug": "semivida-eliminacion-steady-state",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-937",
+    "slug": "fenitoina-corregida-sheiner-tozer",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-938",
+    "slug": "fenitoina-corregida-uremia-winter-tozer",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-939",
+    "slug": "aclaramiento-nivel-digoxina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-940",
+    "slug": "vasoactive-inotrope-score-vis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-941",
+    "slug": "inotrope-score-is",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-942",
+    "slug": "equivalente-noradrenalina-shock",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-943",
+    "slug": "aclaramiento-dosis-litio",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-944",
+    "slug": "toxicidad-teofilina-cinetica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-945",
+    "slug": "nomograma-done-salicilatos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-946",
+    "slug": "alcalinizacion-urinaria-bicarbonato",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-947",
+    "slug": "dosis-n-acetilcisteina-paracetamol",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch23_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-948",
+    "slug": "protocolo-snap-n-acetilcisteina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-949",
+    "slug": "hidroxocobalamina-intoxicacion-cianuro",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-950",
+    "slug": "terapia-hiet-sobredosis-betabloqueantes",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-951",
+    "slug": "atropina-pralidoxima-organofosforados",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-952",
+    "slug": "azul-metileno-metahemoglobinemia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-953",
+    "slug": "poisoning-severity-score-ipcs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-954",
+    "slug": "fomepizol-intoxicacion-alcoholes",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-955",
+    "slug": "naloxona-sobredosis-opiaceos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-956",
+    "slug": "flumazenil-sobredosis-benzodiacepinas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-957",
+    "slug": "cmax-infusion-intravenosa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-958",
+    "slug": "auc-trapezoidal-farmacocinetica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-959",
+    "slug": "interaccion-cyp-aclaramiento",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-960",
+    "slug": "equivalencia-benzodiacepinas-diazepam",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-961",
+    "slug": "corticoides-inhalados-equivalencia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-962",
+    "slug": "clinical-frailty-scale-rockwood-cfs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-963",
+    "slug": "fenotipo-fragilidad-fried",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-964",
+    "slug": "escala-frail-cribado-fragilidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-965",
+    "slug": "cuestionario-prisma-7-fragilidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-966",
+    "slug": "indice-comorbilidad-charlson-edad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-967",
+    "slug": "metodo-cam-delirium",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-968",
+    "slug": "cam-icu-delirium-uci",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-969",
+    "slug": "test-4at-delirium-geriatria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-970",
+    "slug": "indice-katz-actividades-basicas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-971",
+    "slug": "escala-lawton-brody-aivd",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-972",
+    "slug": "test-tug-riesgo-caidas-geriatria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch24_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-973",
+    "slug": "bateria-sppb-rendimiento-fisico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-974",
+    "slug": "mna-evaluacion-nutricional-geriatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-975",
+    "slug": "mna-sf-cribado-nutricional",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-976",
+    "slug": "escala-braden-ulceras-presion",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-977",
+    "slug": "escala-norton-ulceras-presion",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-978",
+    "slug": "criterios-beers-farmacos-inapropiados",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-979",
+    "slug": "criterios-stopp-start-v3-geriatria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-980",
+    "slug": "escala-yesavage-depresion-geriatrica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-981",
+    "slug": "escala-tinetti-marcha-equilibrio",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-982",
+    "slug": "score-pasi-psoriasis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-983",
+    "slug": "regla-nueves-wallace-quemados",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-984",
+    "slug": "grafico-lund-browder-quemados",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-985",
+    "slug": "regla-palma-mano-quemaduras",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-986",
+    "slug": "score-scorten-net-sjs",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-987",
+    "slug": "dlqi-calidad-vida-dermatologia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-988",
+    "slug": "scorad-dermatitis-atopica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-989",
+    "slug": "easi-score-eczema-atopico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-990",
+    "slug": "regla-abcde-melanoma-cutaneo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-991",
+    "slug": "breslow-clark-melanoma-estadiaje",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-992",
+    "slug": "clasificacion-hurley-hidradenitis-supurativa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-993",
+    "slug": "score-sartorius-hidradenitis-supurativa",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-994",
+    "slug": "fototipos-fitzpatrick-piel",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-995",
+    "slug": "score-push-cicatrizacion-ulceras",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-996",
+    "slug": "clasificacion-wagner-pie-diabetico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-997",
+    "slug": "clasificacion-texas-pie-diabetico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch25_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-998",
+    "slug": "correccion-presion-intraocular-paquimetria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-999",
+    "slug": "conversor-agudeza-visual-snellen-logmar",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1000",
+    "slug": "escala-house-brackmann-paralisis-facial",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1001",
+    "slug": "snot-22-rinosinusitis-cronica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1002",
+    "slug": "clasificacion-hipertrofia-amigdalina-brodsky",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1003",
+    "slug": "score-nose-obstruccion-nasal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1004",
+    "slug": "niveles-ganglionares-cervicales-robbins",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1005",
+    "slug": "clasificacion-kernahan-labio-paladar-hendido",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1006",
+    "slug": "indice-gravedad-epistaxis-coakley",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-1007",
+    "slug": "clasificacion-fracturas-mandibulares",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1008",
+    "slug": "glasgow-benefit-score-audifonos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1009",
+    "slug": "anisometropia-magnificacion-retiniana",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1010",
+    "slug": "formula-hoffer-q-lente-intraocular",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-1011",
+    "slug": "formula-srk-t-lente-intraocular",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-1012",
+    "slug": "disfuncion-glandulas-meibomio-mgd",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1013",
+    "slug": "score-toss-conjuntivitis-alergica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1014",
+    "slug": "clasificacion-gustilo-anderson-fracturas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1015",
+    "slug": "clasificacion-garden-fractura-cadera",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1016",
+    "slug": "clasificacion-schatzker-meseta-tibial",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1017",
+    "slug": "clasificacion-neer-humero-proximal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1018",
+    "slug": "harris-hip-score-cadera",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1019",
+    "slug": "oxford-knee-score-rodilla",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1020",
+    "slug": "escala-lysholm-rodilla",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1021",
+    "slug": "escala-actividad-tegner",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1022",
+    "slug": "ikdc-subjetivo-rodilla",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch26_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1023",
+    "slug": "score-dash-miembro-superior",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1024",
+    "slug": "quickdash-miembro-superior",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1025",
+    "slug": "knee-society-score-kss",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-1026",
+    "slug": "score-constant-murley-hombro",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1027",
+    "slug": "ases-score-hombro",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1028",
+    "slug": "clasificacion-hawkins-astragalo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1029",
+    "slug": "clasificacion-danis-weber-tobillo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1030",
+    "slug": "clasificacion-salter-harris-fisis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1031",
+    "slug": "mess-score-salvamento-extremidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1032",
+    "slug": "score-merle-daubigne-cadera",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1033",
+    "slug": "score-rowe-inestabilidad-hombro",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1034",
+    "slug": "conversor-universal-20-analitos-laboratorio",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1035",
+    "slug": "conversion-cortisol-serico",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1036",
+    "slug": "conversion-testosterona-total",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1037",
+    "slug": "conversion-estradiol-pgml-pmol",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1038",
+    "slug": "conversion-vitamina-d-25-oh",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1039",
+    "slug": "conversion-ft4-tiroxina-libre",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1040",
+    "slug": "conversion-ft3-triyodotironina",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1041",
+    "slug": "conversion-troponina-alta-sensibilidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1042",
+    "slug": "conversion-bnp-nt-probnp-edad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1043",
+    "slug": "conversion-dimero-d-feu-ddu",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1044",
+    "slug": "limite-superior-vsg-miller-edad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1045",
+    "slug": "diferencia-iones-fuertes-sida-stewart",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1046",
+    "slug": "diferencia-iones-fuertes-side-efectiva",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1047",
+    "slug": "strong-ion-gap-sig-stewart",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch27_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1048",
+    "slug": "metodo-simplificado-fencl-stewart",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1049",
+    "slug": "conversion-fructosamina-hba1c",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1050",
+    "slug": "cociente-albumina-creatinina-unidades",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1051",
+    "slug": "conversion-mmhg-kpa-presion",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1052",
+    "slug": "numero-necesario-a-tratar-nnt",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1053",
+    "slug": "numero-necesario-para-danar-nnh",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1054",
+    "slug": "riesgo-relativo-y-rrr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1055",
+    "slug": "odds-ratio-intervalo-confianza-woolf",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1056",
+    "slug": "likelihood-ratios-diagnosticos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1057",
+    "slug": "nomograma-fagan-probabilidad-postest",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1058",
+    "slug": "intervalos-confianza-wilson-pruebas-diagnosticas",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1059",
+    "slug": "coeficiente-kappa-cohen-concordancia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1060",
+    "slug": "tamano-muestra-dos-medias-independientes",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1061",
+    "slug": "tamano-muestra-dos-proporciones",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1062",
+    "slug": "calculo-potencia-estadistica-post-hoc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1063",
+    "slug": "indice-youden-curva-roc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1064",
+    "slug": "valores-predictivos-segun-prevalencia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1065",
+    "slug": "area-bajo-curva-roc-c-statistic",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1066",
+    "slug": "conversion-odds-a-probabilidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1067",
+    "slug": "riesgo-atribuible-poblacional-paf",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1068",
+    "slug": "fraccion-atribuible-expuestos",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1069",
+    "slug": "hazard-ratio-medianas-supervivencia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1070",
+    "slug": "simulador-arritmias-monitor-acls",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1071",
+    "slug": "simulador-politrauma-atls-abcde",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1072",
+    "slug": "simulador-codigo-sepsis-hospitalario",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch28_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1073",
+    "slug": "simulador-reanimacion-neonatal-nrp",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1074",
+    "slug": "simulador-shock-pediatrico-pals",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1075",
+    "slug": "banco-preguntas-farmacologia-clinica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1076",
+    "slug": "generador-escenarios-ecoe-osce",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1077",
+    "slug": "peso-corporal-corregido-obesidad",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1078",
+    "slug": "superficie-corporal-haycock",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1079",
+    "slug": "superficie-corporal-gehan-george",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1080",
+    "slug": "superficie-corporal-boyd",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1081",
+    "slug": "harris-benedict-original-1919",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1082",
+    "slug": "harris-benedict-revisada-roza-shizgal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1083",
+    "slug": "gasto-energetico-total-factores",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1084",
+    "slug": "balance-nitrogenado-catabolismo",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1085",
+    "slug": "porcentaje-perdida-peso-involuntaria",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1086",
+    "slug": "indice-conicidad-grasa-corporal",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1087",
+    "slug": "cociente-cintura-estatura-whtr",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1088",
+    "slug": "circunferencia-pantorrilla-sarcopenia",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1089",
+    "slug": "formula-winter-compensacion-acidosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1090",
+    "slug": "compensacion-respiratoria-alcalosis-metabolica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1091",
+    "slug": "compensacion-acidosis-respiratoria-aguda-cronica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1092",
+    "slug": "compensacion-alcalosis-respiratoria-aguda-cronica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1093",
+    "slug": "delta-delta-trastornos-acido-base",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1094",
+    "slug": "cloro-corregido-acidosis-hipercloremica",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1095",
+    "slug": "exceso-base-estandar-sbe",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1096",
+    "slug": "bicarbonato-reanimacion-paro-cardiaco",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-1097",
+    "slug": "efecto-cloro-exceso-base",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch29_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-398",
+    "slug": "precise-dapt-score-sangrado",
+    "componentId": "precise-dapt-score-sangrado",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-399",
+    "slug": "arc-hbr-alto-riesgo-sangrado",
+    "componentId": "arc-hbr-alto-riesgo-sangrado",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-400",
+    "slug": "score-crusade-sangrado-nstemi",
+    "componentId": "score-crusade-sangrado-nstemi",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-401",
+    "slug": "score-atria-acv-fa",
+    "componentId": "score-atria-acv-fa",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-402",
+    "slug": "score-atria-sangrado",
+    "componentId": "score-atria-sangrado",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-403",
+    "slug": "score-orbit-sangrado",
+    "componentId": "score-orbit-sangrado",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-404",
+    "slug": "score-mehran-nefropatia-contraste",
+    "componentId": "score-mehran-nefropatia-contraste",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-405",
+    "slug": "criterios-duke-endocarditis",
+    "componentId": "criterios-duke-endocarditis",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-406",
+    "slug": "criterios-jones-fiebre-reumatica",
+    "componentId": "criterios-jones-fiebre-reumatica",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-407",
+    "slug": "euroscore-ii-cirugia-cardiaca",
+    "componentId": "euroscore-ii-cirugia-cardiaca",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-408",
+    "slug": "qtc-corregido-bloqueo-rama-izquierda",
+    "componentId": "qtc-corregido-bloqueo-rama-izquierda",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-409",
+    "slug": "indice-resistencia-vascular-sistemica-svri",
+    "componentId": "indice-resistencia-vascular-sistemica-svri",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-410",
+    "slug": "gasto-cardiaco-principio-fick",
+    "componentId": "gasto-cardiaco-principio-fick",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-411",
+    "slug": "area-valvular-aortica-gorlin",
+    "componentId": "area-valvular-aortica-gorlin",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-412",
+    "slug": "area-aortica-ecuacion-continuidad",
+    "componentId": "area-aortica-ecuacion-continuidad",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-413",
+    "slug": "clasificacion-forrester-iam",
+    "componentId": "clasificacion-forrester-iam",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-414",
+    "slug": "presion-arterial-pulmonar-sistolica-paps",
+    "componentId": "presion-arterial-pulmonar-sistolica-paps",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-415",
+    "slug": "riesgo-muerte-subita-mch-esc",
+    "componentId": "riesgo-muerte-subita-mch-esc",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-416",
+    "slug": "score-cha2ds2-va-esc-2024",
+    "componentId": "score-cha2ds2-va-esc-2024",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-417",
+    "slug": "hipertrofia-ventricular-izquierda-ecg",
+    "componentId": "hipertrofia-ventricular-izquierda-ecg",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-418",
+    "slug": "indice-tei-rendimiento-miocardico",
+    "componentId": "indice-tei-rendimiento-miocardico",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-419",
+    "slug": "fraccion-acortamiento-ventriculo-izquierdo",
+    "componentId": "fraccion-acortamiento-ventriculo-izquierdo",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-420",
+    "slug": "fevi-metodo-teichholz",
+    "componentId": "fevi-metodo-teichholz",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-421",
+    "slug": "deficit-potasio-cardiaco",
+    "componentId": "deficit-potasio-cardiaco",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-422",
+    "slug": "algoritmo-brugada-tv",
+    "componentId": "algoritmo-brugada-tv",
+    "status": "needs-review",
+    "file": "batch2_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-1098",
+    "slug": "efecto-albumina-exceso-base",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1099",
+    "slug": "score-wells-tvp-dimero-d-ajustado",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1100",
+    "slug": "score-herdoo2-anticoagulacion-mujeres",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1101",
+    "slug": "score-viena-recurrencia-etv",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-1102",
+    "slug": "dash-score-recurrencia-trombosis",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1103",
+    "slug": "metodo-rosendaal-ttr-anticoagulacion",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1104",
+    "slug": "reversion-warfarina-4f-pcc",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1105",
+    "slug": "reversion-dabigatran-idarucizumab",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-1106",
+    "slug": "reversion-andexanet-alfa-apixaban-rivaroxaban",
+    "componentId": null,
+    "status": "needs-review",
+    "file": "batch30_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-423",
+    "slug": "algoritmo-vereckei-avr",
+    "componentId": "algoritmo-vereckei-avr",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-424",
+    "slug": "peguero-lo-presti-hvi",
+    "componentId": "peguero-lo-presti-hvi",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-425",
+    "slug": "indice-choque-modificado-msi",
+    "componentId": "indice-choque-modificado-msi",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-426",
+    "slug": "tfg-mdrd4-idms",
+    "componentId": "tfg-mdrd4-idms",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-427",
+    "slug": "tfg-ckd-epi-cistatina-c",
+    "componentId": "tfg-ckd-epi-cistatina-c",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-428",
+    "slug": "tfg-ckd-epi-creatinina-cistatina-2021",
+    "componentId": "tfg-ckd-epi-creatinina-cistatina-2021",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-429",
+    "slug": "tfg-fas-full-age-spectrum",
+    "componentId": "tfg-fas-full-age-spectrum",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-430",
+    "slug": "tfg-mayo-clinic-cuadratica",
+    "componentId": "tfg-mayo-clinic-cuadratica",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-431",
+    "slug": "tfg-cinetica-kegfr",
+    "componentId": "tfg-cinetica-kegfr",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-432",
+    "slug": "criterios-kdigo-ira-estadiaje",
+    "componentId": "criterios-kdigo-ira-estadiaje",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-433",
+    "slug": "criterios-rifle-falla-renal",
+    "componentId": "criterios-rifle-falla-renal",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-434",
+    "slug": "criterios-akin-falla-renal",
+    "componentId": "criterios-akin-falla-renal",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-435",
+    "slug": "kfre-riesgo-falla-renal-4-variables",
+    "componentId": "kfre-riesgo-falla-renal-4-variables",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-436",
+    "slug": "kfre-riesgo-falla-renal-8-variables",
+    "componentId": "kfre-riesgo-falla-renal-8-variables",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-437",
+    "slug": "feua-fraccion-excretada-acido-urico",
+    "componentId": "feua-fraccion-excretada-acido-urico",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-438",
+    "slug": "femg-fraccion-excretada-magnesio",
+    "componentId": "femg-fraccion-excretada-magnesio",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-439",
+    "slug": "fepo4-reabsorcion-tubular-fosfato",
+    "componentId": "fepo4-reabsorcion-tubular-fosfato",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-440",
+    "slug": "fek-fraccion-excretada-potasio",
+    "componentId": "fek-fraccion-excretada-potasio",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-441",
+    "slug": "gttk-gradiente-transtubular-potasio",
+    "componentId": "gttk-gradiente-transtubular-potasio",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-442",
+    "slug": "producto-calcio-fosforo",
+    "componentId": "producto-calcio-fosforo",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-443",
+    "slug": "formula-adrogue-madias-sodio",
+    "componentId": "formula-adrogue-madias-sodio",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-444",
+    "slug": "ecuacion-edelman-sodio-serico",
+    "componentId": "ecuacion-edelman-sodio-serico",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-445",
+    "slug": "deficit-sodio-hiponatremia",
+    "componentId": "deficit-sodio-hiponatremia",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-446",
+    "slug": "infusion-salina-hipertonica-3-porciento",
+    "componentId": "infusion-salina-hipertonica-3-porciento",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-447",
+    "slug": "deficit-potasio-corporal-estimado",
+    "componentId": "deficit-potasio-corporal-estimado",
+    "status": "needs-review",
+    "file": "batch3_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-448",
+    "slug": "indice-falla-renal-rfi",
+    "componentId": "indice-falla-renal-rfi",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-449",
+    "slug": "brecha-osmolal-urinaria",
+    "componentId": "brecha-osmolal-urinaria",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-450",
+    "slug": "cociente-creatinina-orina-plasma",
+    "componentId": "cociente-creatinina-orina-plasma",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-451",
+    "slug": "cociente-urea-orina-plasma",
+    "componentId": "cociente-urea-orina-plasma",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-452",
+    "slug": "cccr-aclaramiento-calcio-creatinina",
+    "componentId": "cccr-aclaramiento-calcio-creatinina",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-453",
+    "slug": "score-ipss-prostata",
+    "componentId": "score-ipss-prostata",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-454",
+    "slug": "score-stone-colico-renal",
+    "componentId": "score-stone-colico-renal",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-455",
+    "slug": "cociente-aldosterona-renina-arr",
+    "componentId": "cociente-aldosterona-renina-arr",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-456",
+    "slug": "aclaramiento-agua-libre-electrolitos",
+    "componentId": "aclaramiento-agua-libre-electrolitos",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-457",
+    "slug": "tasa-reduccion-urea-hemodialisis-urr",
+    "componentId": "tasa-reduccion-urea-hemodialisis-urr",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-458",
+    "slug": "ktv-daugirdas-segunda-generacion",
+    "componentId": "ktv-daugirdas-segunda-generacion",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-459",
+    "slug": "aclaramiento-creatinina-orina-24-horas",
+    "componentId": "aclaramiento-creatinina-orina-24-horas",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-460",
+    "slug": "feli-fraccion-excretada-litio",
+    "componentId": "feli-fraccion-excretada-litio",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-461",
+    "slug": "reserva-funcional-renal",
+    "componentId": "reserva-funcional-renal",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-462",
+    "slug": "mapa-calor-kdigo-erc",
+    "componentId": "mapa-calor-kdigo-erc",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-463",
+    "slug": "isat-saturacion-transferrina-erc",
+    "componentId": "isat-saturacion-transferrina-erc",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-464",
+    "slug": "cockcroft-gault-peso-ajustado",
+    "componentId": "cockcroft-gault-peso-ajustado",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-465",
+    "slug": "osmolalidad-urinaria-calculada",
+    "componentId": "osmolalidad-urinaria-calculada",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-466",
+    "slug": "reposicion-bicarbonato-atr-tipo-2",
+    "componentId": "reposicion-bicarbonato-atr-tipo-2",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-467",
+    "slug": "relacion-calcio-creatinina-orina-aislada",
+    "componentId": "relacion-calcio-creatinina-orina-aislada",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-468",
+    "slug": "psi-port-score-neumonia",
+    "componentId": "psi-port-score-neumonia",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-469",
+    "slug": "smart-cop-neumonia-uci",
+    "componentId": "smart-cop-neumonia-uci",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-470",
+    "slug": "criterios-ats-idsa-neumonia-uci",
+    "componentId": "criterios-ats-idsa-neumonia-uci",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-471",
+    "slug": "indice-bode-epoc",
+    "componentId": "indice-bode-epoc",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-472",
+    "slug": "indice-bodex-epoc",
+    "componentId": "indice-bodex-epoc",
+    "status": "needs-review",
+    "file": "batch4_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-473",
+    "slug": "escala-disnea-mmrc",
+    "componentId": "escala-disnea-mmrc",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-474",
+    "slug": "cat-copd-assessment-test",
+    "componentId": "cat-copd-assessment-test",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-475",
+    "slug": "clasificacion-gold-epoc-abe",
+    "componentId": "clasificacion-gold-epoc-abe",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-476",
+    "slug": "pef-flujo-espiratorio-pico-predicho",
+    "componentId": "pef-flujo-espiratorio-pico-predicho",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-477",
+    "slug": "criterios-light-derrame-pleural",
+    "componentId": "criterios-light-derrame-pleural",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-478",
+    "slug": "gradiente-albumina-liquido-pleural",
+    "componentId": "gradiente-albumina-liquido-pleural",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-479",
+    "slug": "indice-horowitz-pao2-fio2",
+    "componentId": "indice-horowitz-pao2-fio2",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-480",
+    "slug": "indice-sao2-fio2-rice",
+    "componentId": "indice-sao2-fio2-rice",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-481",
+    "slug": "indice-oxigenacion-oi-pediatrico",
+    "componentId": "indice-oxigenacion-oi-pediatrico",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-482",
+    "slug": "indice-saturacion-oxigeno-osi",
+    "componentId": "indice-saturacion-oxigeno-osi",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-483",
+    "slug": "definicion-berlin-sdra",
+    "componentId": "definicion-berlin-sdra",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-484",
+    "slug": "driving-pressure-ventilacion-mecanica",
+    "componentId": "driving-pressure-ventilacion-mecanica",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-485",
+    "slug": "compliance-pulmonar-estatica",
+    "componentId": "compliance-pulmonar-estatica",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-486",
+    "slug": "compliance-pulmonar-dinamica",
+    "componentId": "compliance-pulmonar-dinamica",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-487",
+    "slug": "resistencia-via-aerea-ventilacion",
+    "componentId": "resistencia-via-aerea-ventilacion",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-488",
+    "slug": "indice-rsbi-tobin-destete",
+    "componentId": "indice-rsbi-tobin-destete",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-489",
+    "slug": "ventilacion-minuto-y-alveolar",
+    "componentId": "ventilacion-minuto-y-alveolar",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-490",
+    "slug": "fraccion-espacio-muerto-enghoff-bohr",
+    "componentId": "fraccion-espacio-muerto-enghoff-bohr",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-491",
+    "slug": "ecuacion-aire-alveolar-pao2",
+    "componentId": "ecuacion-aire-alveolar-pao2",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-492",
+    "slug": "escala-somnolencia-epworth",
+    "componentId": "escala-somnolencia-epworth",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-493",
+    "slug": "score-cpis-neumonia-ventilador",
+    "componentId": "score-cpis-neumonia-ventilador",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-494",
+    "slug": "score-murray-dano-pulmonar",
+    "componentId": "score-murray-dano-pulmonar",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-495",
+    "slug": "score-hacor-fracaso-vmni",
+    "componentId": "score-hacor-fracaso-vmni",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-496",
+    "slug": "conversion-spo2-fio2-a-pao2-fio2",
+    "componentId": "conversion-spo2-fio2-a-pao2-fio2",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-497",
+    "slug": "contenido-arterial-oxigeno-cao2-do2",
+    "componentId": "contenido-arterial-oxigeno-cao2-do2",
+    "status": "needs-review",
+    "file": "batch5_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-498",
+    "slug": "extraccion-tisular-oxigeno-ero2",
+    "componentId": "extraccion-tisular-oxigeno-ero2",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-499",
+    "slug": "shunt-intrapulmonar-qs-qt",
+    "componentId": "shunt-intrapulmonar-qs-qt",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-500",
+    "slug": "ajuste-frecuencia-respiratoria-paco2",
+    "componentId": "ajuste-frecuencia-respiratoria-paco2",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-501",
+    "slug": "potencia-mecanica-gattinoni",
+    "componentId": "potencia-mecanica-gattinoni",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-502",
+    "slug": "stop-bang-ponderado-sahos",
+    "componentId": "stop-bang-ponderado-sahos",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-503",
+    "slug": "permeabilidad-alveolo-capilar",
+    "componentId": "permeabilidad-alveolo-capilar",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-504",
+    "slug": "constante-tiempo-pulmonar-tau",
+    "componentId": "constante-tiempo-pulmonar-tau",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-505",
+    "slug": "auto-peep-intrinseca",
+    "componentId": "auto-peep-intrinseca",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-506",
+    "slug": "dlco-corregida-hemoglobina",
+    "componentId": "dlco-corregida-hemoglobina",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-507",
+    "slug": "presion-transpulmonar-esofagica",
+    "componentId": "presion-transpulmonar-esofagica",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-508",
+    "slug": "p01-presion-oclusion-esfuerzo",
+    "componentId": "p01-presion-oclusion-esfuerzo",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-509",
+    "slug": "indice-disnea-bdi-tdi-mahler",
+    "componentId": "indice-disnea-bdi-tdi-mahler",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-510",
+    "slug": "score-apache-ii-criticos",
+    "componentId": "score-apache-ii-criticos",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-511",
+    "slug": "score-apache-iv-mortalidad-uci",
+    "componentId": "score-apache-iv-mortalidad-uci",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-512",
+    "slug": "saps-ii-score-gravedad-uci",
+    "componentId": "saps-ii-score-gravedad-uci",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-513",
+    "slug": "saps-3-score-mortalidad-uci",
+    "componentId": "saps-3-score-mortalidad-uci",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-514",
+    "slug": "injury-severity-score-iss-trauma",
+    "componentId": "injury-severity-score-iss-trauma",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-515",
+    "slug": "revised-trauma-score-rts",
+    "componentId": "revised-trauma-score-rts",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-516",
+    "slug": "triss-probabilidad-supervivencia-trauma",
+    "componentId": "triss-probabilidad-supervivencia-trauma",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-517",
+    "slug": "score-gap-mortalidad-trauma",
+    "componentId": "score-gap-mortalidad-trauma",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-518",
+    "slug": "big-score-trauma-pediatrico",
+    "componentId": "big-score-trauma-pediatrico",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-519",
+    "slug": "sipa-shock-index-pediatrico",
+    "componentId": "sipa-shock-index-pediatrico",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-520",
+    "slug": "criterios-nexus-columna-cervical",
+    "componentId": "criterios-nexus-columna-cervical",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-521",
+    "slug": "canadian-c-spine-rule",
+    "componentId": "canadian-c-spine-rule",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-522",
+    "slug": "canadian-ct-head-rule-tac-craneo",
+    "componentId": "canadian-ct-head-rule-tac-craneo",
+    "status": "needs-review",
+    "file": "batch6_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-523",
+    "slug": "criterios-new-orleans-tac-craneo",
+    "componentId": "criterios-new-orleans-tac-craneo",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-524",
+    "slug": "pecarn-trauma-craneal-pediatrico",
+    "componentId": "pecarn-trauma-craneal-pediatrico",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-525",
+    "slug": "regla-san-francisco-sincope-sfsr",
+    "componentId": "regla-san-francisco-sincope-sfsr",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-526",
+    "slug": "canadian-syncope-risk-score",
+    "componentId": "canadian-syncope-risk-score",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-527",
+    "slug": "score-oesil-sincope",
+    "componentId": "score-oesil-sincope",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-528",
+    "slug": "nomograma-rumack-matthew-paracetamol",
+    "componentId": "nomograma-rumack-matthew-paracetamol",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-529",
+    "slug": "brecha-osmolar-alcoholes-toxicos",
+    "componentId": "brecha-osmolar-alcoholes-toxicos",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-530",
+    "slug": "formula-brooke-modificada-quemados",
+    "componentId": "formula-brooke-modificada-quemados",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-531",
+    "slug": "formula-galveston-quemaduras-pediatricas",
+    "componentId": "formula-galveston-quemaduras-pediatricas",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-532",
+    "slug": "score-baux-revisado-quemaduras",
+    "componentId": "score-baux-revisado-quemaduras",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-533",
+    "slug": "carboxihemoglobina-cinetica-co",
+    "componentId": "carboxihemoglobina-cinetica-co",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-534",
+    "slug": "glasgow-pediatrico-tce",
+    "componentId": "glasgow-pediatrico-tce",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-535",
+    "slug": "algoritmo-acls-paro-cardiaco",
+    "componentId": "algoritmo-acls-paro-cardiaco",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-536",
+    "slug": "algoritmo-acls-taquicardias",
+    "componentId": "algoritmo-acls-taquicardias",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-537",
+    "slug": "algoritmo-acls-bradicardias",
+    "componentId": "algoritmo-acls-bradicardias",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-538",
+    "slug": "score-alvarado-modificado-mantrels",
+    "componentId": "score-alvarado-modificado-mantrels",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-539",
+    "slug": "air-score-apendicitis-aguda",
+    "componentId": "air-score-apendicitis-aguda",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-540",
+    "slug": "criterios-centor-mcisaac",
+    "componentId": "criterios-centor-mcisaac",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-541",
+    "slug": "feverpain-score-faringitis",
+    "componentId": "feverpain-score-faringitis",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-542",
+    "slug": "reglas-ottawa-tobillo-pie",
+    "componentId": "reglas-ottawa-tobillo-pie",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-543",
+    "slug": "regla-ottawa-rodilla",
+    "componentId": "regla-ottawa-rodilla",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-544",
+    "slug": "criterios-pittsburgh-rodilla",
+    "componentId": "criterios-pittsburgh-rodilla",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-545",
+    "slug": "score-four-coma-uci",
+    "componentId": "score-four-coma-uci",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-546",
+    "slug": "criterios-hemodialisis-litio",
+    "componentId": "criterios-hemodialisis-litio",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-547",
+    "slug": "isth-score-cid-sobreaguda",
+    "componentId": "isth-score-cid-sobreaguda",
+    "status": "needs-review",
+    "file": "batch7_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-548",
+    "slug": "algoritmo-secuencia-intubacion-rapida-rsi",
+    "componentId": "algoritmo-secuencia-intubacion-rapida-rsi",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-549",
+    "slug": "criterios-lemon-via-aerea-dificil",
+    "componentId": "criterios-lemon-via-aerea-dificil",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-550",
+    "slug": "regla-3-3-2-via-aerea",
+    "componentId": "regla-3-3-2-via-aerea",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-551",
+    "slug": "score-respuesta-volumen-plr",
+    "componentId": "score-respuesta-volumen-plr",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-552",
+    "slug": "escala-nihss-ictus-agudo",
+    "componentId": "escala-nihss-ictus-agudo",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-553",
+    "slug": "escala-rankin-modificada-mrs",
+    "componentId": "escala-rankin-modificada-mrs",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-554",
+    "slug": "indice-barthel-actividades-vida-diaria",
+    "componentId": "indice-barthel-actividades-vida-diaria",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-555",
+    "slug": "score-aspects-tac-ictus",
+    "componentId": "score-aspects-tac-ictus",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-556",
+    "slug": "escala-hunt-hess-hsa",
+    "componentId": "escala-hunt-hess-hsa",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-557",
+    "slug": "escala-fisher-tac-hsa",
+    "componentId": "escala-fisher-tac-hsa",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-558",
+    "slug": "escala-fisher-modificada-claassen",
+    "componentId": "escala-fisher-modificada-claassen",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-559",
+    "slug": "escala-wfns-hemorragia-subaracnoidea",
+    "componentId": "escala-wfns-hemorragia-subaracnoidea",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-560",
+    "slug": "ich-score-hemorragia-intracerebral",
+    "componentId": "ich-score-hemorragia-intracerebral",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-561",
+    "slug": "volumen-hematoma-cerebral-abc2",
+    "componentId": "volumen-hematoma-cerebral-abc2",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-562",
+    "slug": "func-score-independencia-hematoma",
+    "componentId": "func-score-independencia-hematoma",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-563",
+    "slug": "chant-score-pronostico-hic",
+    "componentId": "chant-score-pronostico-hic",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-564",
+    "slug": "escala-edss-esclerosis-multiple",
+    "componentId": "escala-edss-esclerosis-multiple",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-565",
+    "slug": "moca-test-deterioro-cognitivo",
+    "componentId": "moca-test-deterioro-cognitivo",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-566",
+    "slug": "mmse-folstein-cognitivo",
+    "componentId": "mmse-folstein-cognitivo",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-567",
+    "slug": "cdr-clinical-dementia-rating",
+    "componentId": "cdr-clinical-dementia-rating",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-568",
+    "slug": "escala-gds-reisberg-alzheimer",
+    "componentId": "escala-gds-reisberg-alzheimer",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-569",
+    "slug": "escala-hoehn-yahr-parkinson",
+    "componentId": "escala-hoehn-yahr-parkinson",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-570",
+    "slug": "regla-ottawa-cefalea-hsa",
+    "componentId": "regla-ottawa-cefalea-hsa",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-571",
+    "slug": "clasificacion-mgfa-miastenia-gravis",
+    "componentId": "clasificacion-mgfa-miastenia-gravis",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-572",
+    "slug": "escala-hughes-guillain-barre",
+    "componentId": "escala-hughes-guillain-barre",
+    "status": "needs-review",
+    "file": "batch8_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-573",
+    "slug": "score-egris-insuficiencia-respiratoria-gbs",
+    "componentId": "score-egris-insuficiencia-respiratoria-gbs",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-574",
+    "slug": "megos-score-pronostico-guillain-barre",
+    "componentId": "megos-score-pronostico-guillain-barre",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-575",
+    "slug": "score-abcd3-i-ait",
+    "componentId": "score-abcd3-i-ait",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-576",
+    "slug": "score-sedan-hemorragia-trombolisis",
+    "componentId": "score-sedan-hemorragia-trombolisis",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-577",
+    "slug": "hat-score-sangrado-trombolisis",
+    "componentId": "hat-score-sangrado-trombolisis",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-578",
+    "slug": "dragon-score-ictus-trombolisis",
+    "componentId": "dragon-score-ictus-trombolisis",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-579",
+    "slug": "stess-score-estado-epileptico",
+    "componentId": "stess-score-estado-epileptico",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-580",
+    "slug": "emse-score-mortalidad-epilepsia",
+    "componentId": "emse-score-mortalidad-epilepsia",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-581",
+    "slug": "presion-perfusion-cerebral-ppc",
+    "componentId": "presion-perfusion-cerebral-ppc",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-582",
+    "slug": "distensibilidad-craneal-pvi",
+    "componentId": "distensibilidad-craneal-pvi",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-583",
+    "slug": "desviacion-linea-media-tac-cerebral",
+    "componentId": "desviacion-linea-media-tac-cerebral",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-584",
+    "slug": "escala-somnolencia-stanford",
+    "componentId": "escala-somnolencia-stanford",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-585",
+    "slug": "score-pronostico-absceso-cerebral",
+    "componentId": "score-pronostico-absceso-cerebral",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "GENERIC_FALLBACK"
+  },
+  {
+    "id": "tool-amt-586",
+    "slug": "criterios-hsa-perimesencefalica",
+    "componentId": "criterios-hsa-perimesencefalica",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-587",
+    "slug": "score-rockall-completo-hda",
+    "componentId": "score-rockall-completo-hda",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-588",
+    "slug": "score-aims65-hemorragia-digestiva",
+    "componentId": "score-aims65-hemorragia-digestiva",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-589",
+    "slug": "score-oakland-hemorragia-digestiva-baja",
+    "componentId": "score-oakland-hemorragia-digestiva-baja",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-590",
+    "slug": "indice-truelove-witts-colitis-ulcerosa",
+    "componentId": "indice-truelove-witts-colitis-ulcerosa",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-591",
+    "slug": "mayo-score-colitis-ulcerosa",
+    "componentId": "mayo-score-colitis-ulcerosa",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-592",
+    "slug": "mayo-parcial-no-invasivo",
+    "componentId": "mayo-parcial-no-invasivo",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-593",
+    "slug": "cdai-indice-actividad-crohn",
+    "componentId": "cdai-indice-actividad-crohn",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-594",
+    "slug": "indice-harvey-bradshaw-hbi-crohn",
+    "componentId": "indice-harvey-bradshaw-hbi-crohn",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-595",
+    "slug": "score-bisap-pancreatitis-aguda",
+    "componentId": "score-bisap-pancreatitis-aguda",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "specific-react-component"
+  },
+  {
+    "id": "tool-amt-596",
+    "slug": "criterios-ranson-pancreatitis",
+    "componentId": "criterios-ranson-pancreatitis",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  },
+  {
+    "id": "tool-amt-597",
+    "slug": "clasificacion-atlanta-pancreatitis",
+    "componentId": "clasificacion-atlanta-pancreatitis",
+    "status": "needs-review",
+    "file": "batch9_entries.ts",
+    "routeType": "v27-explicit"
+  }
+]

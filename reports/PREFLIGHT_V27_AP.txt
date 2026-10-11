@@ -1,0 +1,9 @@
+PREPUBLICACIÓN: NO APROBADA (8 bloqueos).
+ - 60 herramientas de lotes 19–30 carecen de algoritmo específico.
+ - 150 herramientas siguen cayendo en interfaz genérica sin cálculo específico.
+ - El HTML inicial tiene noindex: Google no debe indexarlo.
+ - La lista de rutas clínicamente aprobadas para indexar está vacía.
+ - No existe node_modules en esta copia para comprobar npm run build.
+ - No se ha verificado el paquete de producción dist/index.html.
+ - Falta auditoría clínica independiente documentada de cada motor (fórmulas, dosis, rangos, citas).
+ - Falta confirmación de licencia/permiso de publicación de cuestionarios y escalas restringidas.

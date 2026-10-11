@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@layer base {
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f7faff;
+    color: #102448;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select, textarea { font: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid #2584ff; outline-offset: 2px; }
+  code, pre, .font-mono {font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;}
+}
+:root {--clinical-blue:#0866e9;--clinical-navy:#11264c;--clinical-muted:#607595;--clinical-border:#e3eaf5;--clinical-shadow:0 10px 28px rgba(30,79,143,.075);}
+* {box-sizing:border-box;}
+::-webkit-scrollbar {width:8px;height:8px;}
+::-webkit-scrollbar-track {background:#f1f6fd;}
+::-webkit-scrollbar-thumb {background:#c4d5ed;border-radius:9px;}
+::selection {background:#d5eaff;color:#1043a0;}
+
+/* ── Global navigation ──────────────────────────── */
+.clinical-header {background:rgba(255,255,255,.97);border-bottom:1px solid #e5edf8;box-shadow:0 3px 20px rgba(38,83,140,.045);backdrop-filter:blur(18px);}
+.clinical-brand-mark {width:45px;height:45px;border-radius:14px;background:linear-gradient(145deg,#0394ff,#0860d9);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 7px 20px rgba(16,109,233,.2);}
+.clinical-brand-name {color:#112c54;font-size:19px;font-weight:850;letter-spacing:-.045em;white-space:nowrap;}
+.clinical-brand-subtitle {color:#076bdb;font-size:12px;font-weight:800;letter-spacing:.07em;margin-top:1px;}
+.clinical-beta-label {display:inline-block;color:#5f789c;font-weight:700;font-size:9px;letter-spacing:.06em;padding:2px 6px;background:#eaf2fc;border-radius:5px;vertical-align:1px;margin-left:3px;}
+.clinical-nav-link {position:relative;color:#344564;padding:12px 14px;border-radius:10px;font-size:14px;font-weight:650;white-space:nowrap;transition:background .2s,color .2s;}
+.clinical-nav-link:hover {background:#f0f6ff;color:#0866e9;}
+.clinical-nav-active {color:#0769e2;}
+.clinical-nav-active:after {content:'';position:absolute;bottom:-13px;left:17px;right:17px;height:3px;border-radius:3px;background:#0866e9;}
+.clinical-header-search {border:1px solid #e3ebf7;background:#f7faff;color:#788aaa;box-shadow:inset 0 0 0 1px #f3f7ff;min-width:180px;max-width:310px;flex:1;text-align:left;}
+.clinical-header-search:hover {border-color:#9cc4fb;background:#fff;color:#0866e9;}
+.clinical-header-search kbd {white-space:nowrap;color:#95a5bf;}
+.clinical-nav-icon {padding:11px;border:1px solid #e3ebf8;border-radius:12px;background:#f7faff;color:#116bdb;}
+.clinical-mobile-menu {padding:16px 20px 22px;background:#fff;border-top:1px solid #e7eefa;box-shadow:0 20px 28px rgba(11,47,108,.08);}
+.clinical-mobile-item {display:flex;gap:9px;align-items:center;background:#f5f9ff;color:#203959;border:1px solid #e1eaf7;border-radius:12px;padding:12px;font-size:13px;font-weight:700;}
+.clinical-mobile-chip {display:flex;align-items:center;gap:4px;padding:7px 10px;border-radius:30px;background:#edf5ff;color:#185bb2;font-size:11px;font-weight:650;}
+
+/* ── Reference-inspired homepage ──────────────── */
+.clinical-home {background:linear-gradient(180deg,#fff 0%,#f9fbff 50%,#f6faff 100%);min-height:100vh;}
+.clinical-hero {background:radial-gradient(circle at 67% 34%,#8bd1ff 0%,transparent 37%),linear-gradient(112deg,#f4faff 0%,#e3f3ff 43%,#8bcfff 100%);isolation:isolate;border-radius:0 0 32px 32px;}
+.clinical-hero:before {content:'';position:absolute;pointer-events:none;z-index:0;right:-6%;top:-40%;width:65%;height:140%;border-radius:50%;border:90px solid rgba(255,255,255,.13);transform:rotate(-18deg);}
+.clinical-hero:after {content:'';position:absolute;pointer-events:none;z-index:0;right:0;bottom:0;width:47%;height:55%;background:radial-gradient(ellipse at right bottom,rgba(5,102,231,.35),transparent 72%);}
+.clinical-hero-art {position:absolute;z-index:0;right:0;top:0;height:100%;width:48%;overflow:hidden;display:flex;align-items:stretch;justify-content:flex-end;}
+.clinical-hero-art:before {content:'';z-index:2;position:absolute;inset:0;background:linear-gradient(90deg,#c9eaff 0%,rgba(201,234,255,.18) 18%,transparent 42%);pointer-events:none;}
+.clinical-hero-art img {height:100%;width:100%;object-fit:cover;object-position:46% 18%;filter:saturate(1.06);}
+.clinical-hero-inner {min-height:464px;display:flex;align-items:center;}
+.clinical-hero-copy {width:65%;}
+.clinical-eyebrow {display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.105em;font-weight:800;color:#246ab0;background:rgba(255,255,255,.63);border:1px solid rgba(127,187,244,.3);border-radius:100px;padding:7px 12px;margin-bottom:20px;}
+.clinical-eyebrow-dot {width:7px;height:7px;background:#1787eb;border-radius:50%;box-shadow:0 0 0 4px rgba(23,135,235,.1);}
+.clinical-hero-heading {font-weight:850;letter-spacing:-.047em;color:#10264d;font-size:clamp(36px,4.1vw,62px);line-height:1.105;max-width:850px;}
+.clinical-hero-heading>span {color:#096bdc;}
+.clinical-hero-description {font-size:clamp(15px,1.5vw,20px);line-height:1.65;color:#263e66;max-width:630px;margin-top:18px;}
+.clinical-hero-search {display:flex;align-items:center;text-align:left;gap:14px;max-width:685px;width:100%;min-height:61px;margin-top:26px;padding:6px 7px 6px 20px;border:1px solid #e2edf9;background:#fff;border-radius:15px;box-shadow:0 10px 30px rgba(35,91,163,.12);color:#788da7;transition:transform .2s,box-shadow .2s;}
+.clinical-hero-search:hover {transform:translateY(-1px);box-shadow:0 14px 34px rgba(26,93,178,.18);}
+.clinical-hero-search-icon {flex:none;color:#7e98b5;}
+.clinical-hero-search>span:nth-child(2) {flex:1;font-size:16px;}
+.clinical-search-cta {background:linear-gradient(135deg,#147efd,#055bd6);height:49px;min-width:73px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 6px 15px rgba(11,103,227,.23);}
+.clinical-hero-stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:690px;margin-top:28px;}
+.clinical-stat {display:flex;align-items:center;gap:14px;min-height:80px;padding:13px 16px;border:1px solid rgba(255,255,255,.85);border-radius:16px;background:rgba(255,255,255,.85);box-shadow:0 7px 22px rgba(54,118,185,.1);backdrop-filter:blur(8px);}
+.clinical-stat-icon {width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#1169cf;background:#e6f2ff;flex:none;}
+.clinical-stat strong {display:block;font-size:26px;line-height:1.15;font-weight:850;color:#152e58;}
+.clinical-stat small {display:block;font-size:12px;font-weight:650;color:#597499;margin-top:4px;}
+.clinical-review-note {display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:1px solid #dae9fa;background:#f0f7ff;color:#567095;font-size:12px;line-height:1.5;}
+.clinical-review-note svg {color:#2673d7;}
+.clinical-review-note strong {color:#204a83;}
+.clinical-section-heading {display:flex;align-items:end;justify-content:space-between;gap:18px;}
+.clinical-section-heading h2 {font-size:clamp(22px,2vw,29px);font-weight:850;letter-spacing:-.035em;color:#12264a;}
+.clinical-section-heading p {color:#7285a0;font-size:13px;margin-top:5px;}
+.clinical-section-link {color:#0664df;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:750;white-space:nowrap;padding-bottom:3px;}
+.clinical-section-link:hover {color:#004cab;text-decoration:underline;}
+.clinical-specialties-grid {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;}
+.clinical-specialty-card {min-height:150px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 7px 16px;text-align:center;border-radius:16px;border:1px solid #e4ebf5;background:#fff;box-shadow:0 5px 15px rgba(24,72,133,.055);transition:transform .2s,box-shadow .2s,border-color .2s;color:#172e55;}
+.clinical-specialty-card:hover {transform:translateY(-3px);border-color:#b8d8ff;box-shadow:0 11px 25px rgba(32,91,159,.11);}
+.clinical-specialty-icon {display:flex;align-items:center;justify-content:center;width:53px;height:53px;border-radius:17px;margin-bottom:12px;}
+.clinical-specialty-icon svg {width:29px;height:29px;stroke-width:2.1;}
+.clinical-specialty-card strong {font-size:12px;font-weight:790;line-height:1.35;overflow-wrap:anywhere;}
+.clinical-specialty-card small {font-size:11px;color:#7588a4;font-weight:600;margin-top:4px;}
+.clinical-all-specialties {background:linear-gradient(145deg,#f0f6ff,#e5effe);border-color:#dce9ff;}
+.tone-rose {background:#fff0f4;color:#e94070;}.tone-sky {background:#e8f4ff;color:#1680ea;}.tone-violet {background:#f3eaff;color:#8652c8;}.tone-emerald {background:#e6f9f2;color:#0caa82;}.tone-indigo {background:#edf0ff;color:#5866cd;}.tone-amber {background:#fff5e3;color:#ec9a18;}.tone-pink {background:#ffecf6;color:#d944a9;}.tone-cyan {background:#e8f8ff;color:#0c98c2;}.tone-blue {background:#e4efff;color:#1266db;}
+.clinical-popular-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.clinical-popular-card {display:flex;align-items:flex-start;text-align:left;gap:13px;min-height:127px;padding:19px 15px 15px;border:1px solid #e3eaf5;background:white;border-radius:17px;box-shadow:var(--clinical-shadow);transition:transform .2s,border-color .2s;}
+.clinical-popular-card:hover {transform:translateY(-2px);border-color:#b8d8ff;}
+.clinical-popular-icon {width:48px;height:48px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:14px;}
+.clinical-popular-icon svg {width:25px;height:25px;}
+.clinical-popular-card strong {font-size:14px;color:#192c4e;font-weight:830;line-height:1.2;}
+.clinical-popular-card small {font-size:12px;color:#71829a;line-height:1.5;}
+.clinical-preview-pill {background:#e6f8f0;color:#19825f;font-size:10px;font-weight:750;padding:4px 8px;border-radius:99px;margin-top:5px;}
+.clinical-card-chevron {color:#a0b1c9;flex:none;margin-top:2px;}
+.clinical-catalog-section {border-top:1px solid #e6edf9;padding-top:35px;}
+.clinical-catalog-total {display:inline-flex;padding:8px 12px;border-radius:10px;background:#e7f1ff;color:#1b64bf;font-size:12px;font-weight:800;}
+.clinical-catalog-panel {background:#fff;border:1px solid #e2eaf6;border-radius:20px;padding:20px;box-shadow:var(--clinical-shadow);}
+.clinical-catalog-toolbar {display:flex;align-items:center;justify-content:space-between;gap:18px;}
+.clinical-filter-search {display:flex;align-items:center;gap:11px;padding:13px 16px;flex:1;max-width:580px;border:1px solid #dfe9f6;background:#f9fbff;border-radius:13px;color:#6483a9;}
+.clinical-filter-search:focus-within {outline:2px solid #9cc6ff;background:white;}
+.clinical-filter-search input {flex:1;min-width:0;background:transparent;color:#1c355b;font-size:13px;outline:none;}
+.clinical-filter-search input::placeholder {color:#94a5bd;}
+.clinical-filter-indicator {display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#6c82a1;white-space:nowrap;}
+.clinical-filter-pills {display:flex;overflow-x:auto;gap:8px;padding:18px 0 20px;scrollbar-width:thin;}
+.clinical-filter-pill {padding:8px 12px;white-space:nowrap;color:#476286;border:1px solid #e4ebf6;border-radius:99px;font-size:12px;font-weight:670;background:#f7faff;transition:background .2s;}
+.clinical-filter-pill:hover {background:#e9f4ff;color:#1266d8;}
+.clinical-filter-pill.active {background:#0871ec;border-color:#0871ec;color:#fff;box-shadow:0 6px 14px rgba(5,100,229,.18);}
+.clinical-tool-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.clinical-tool-card {display:flex;flex-direction:column;gap:11px;min-height:192px;padding:18px;border:1px solid #e5edf8;border-radius:15px;background:#fff;color:#223759;transition:transform .18s,border-color .18s,box-shadow .18s;}
+.clinical-tool-card:hover {transform:translateY(-2px);border-color:#bedbff;box-shadow:0 9px 22px rgba(41,95,165,.09);}
+.clinical-tool-card-top {display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.clinical-tool-card-tag {font-size:10px;font-weight:750;color:#1269d5;padding:5px 9px;background:#e9f3ff;border-radius:6px;}
+.clinical-tool-card-number {font-size:10px;color:#98a8bf;}
+.clinical-tool-card h3 {font-size:14px;line-height:1.35;font-weight:810;color:#142b50;}
+.clinical-tool-card p {font-size:11.5px;line-height:1.5;color:#7387a0;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.clinical-tool-card-bottom {border-top:1px solid #edf1f8;padding-top:11px;display:flex;justify-content:space-between;gap:8px;font-size:10.5px;color:#6c80a0;}
+.clinical-tool-card-bottom>span {display:inline-flex;align-items:center;gap:5px;}
+.clinical-tool-card-bottom>span:last-child {color:#1068d5;font-weight:770;white-space:nowrap;}
+.clinical-tool-dot {height:6px;width:6px;flex:none;border-radius:50%;background:#39b99a;}
+.clinical-load-more {padding:25px 0 5px;text-align:center;}
+.clinical-load-more button,.clinical-empty button {display:inline-flex;gap:8px;align-items:center;background:#edf5ff;color:#1668cf;border:1px solid #d8eaff;border-radius:11px;padding:12px 18px;font-size:13px;font-weight:770;}
+.clinical-empty {padding:50px 12px;color:#8193ac;text-align:center;display:flex;flex-direction:column;align-items:center;gap:9px;}
+.clinical-empty h3 {color:#234570;font-size:18px;font-weight:750;}
+
+/* ── Light tools, forms, and existing clinical components ── */
+.clinical-light [class*="bg-slate-950"],.clinical-light [class*="bg-slate-900"] {background-color:#fff;}
+.clinical-light [class*="bg-slate-800"] {background-color:#f0f6ff;}
+.clinical-light [class*="bg-slate-700"] {background-color:#e7f0fc;}
+.clinical-light [class*="border-slate-800"],.clinical-light [class*="border-slate-700"] {border-color:#e1eaf5;}
+.clinical-light [class*="border-slate-900"] {border-color:#e9eff9;}
+.clinical-light .text-white,.clinical-light .text-slate-100,.clinical-light .text-slate-200 {color:#142b50;}
+.clinical-light .text-slate-300 {color:#425c7e;}
+.clinical-light .text-slate-400 {color:#647d9e;}
+.clinical-light .text-slate-500 {color:#7991ae;}
+.clinical-light .text-teal-400,.clinical-light .text-teal-300 {color:#0b70d8;}
+.clinical-light .text-cyan-400 {color:#087bbd;}
+.clinical-light .text-amber-100,.clinical-light .text-amber-200,.clinical-light .text-amber-300 {color:#8d5813;}
+.clinical-light .text-emerald-400 {color:#0b9f75;}
+.clinical-light .text-rose-400 {color:#df4a6a;}
+.clinical-light [class*="bg-teal-500"]:not([class*="bg-teal-500/"]),.clinical-light [class*="bg-blue-600"]:not([class*="bg-blue-600/"]) {color:#fff;}
+.clinical-light input,.clinical-light select,.clinical-light textarea {color:#183458;}
+.clinical-light input::placeholder,.clinical-light textarea::placeholder {color:#879bb7;}
+.clinical-light .clinical-calculator-content [class*="bg-slate"] {box-shadow:0 4px 16px rgba(27,85,157,.045);}
+.clinical-light [class*="bg-amber-950"] {background:#fff5e6;border-color:#f3d299;}
+.clinical-light [class*="bg-rose-950"],.clinical-light [class*="bg-red-950"] {background:#fff0f1;}
+.clinical-light [class*="bg-emerald-950"] {background:#e8f8f3;}
+.clinical-light [class*="bg-teal-950"] {background:#eaf7fb;}
+.clinical-light [class*="bg-blue-950"] {background:#eaf3ff;}
+.clinical-light .clinical-calculator-content [class*="bg-slate-9"] {background:#fff;}
+.clinical-light .clinical-calculator-content input,.clinical-light .clinical-calculator-content select,.clinical-light .clinical-calculator-content textarea {background:#fff;border:1px solid #cddced;border-radius:9px;padding:9px 10px;color:#122b51;min-height:38px;max-width:100%;}
+.clinical-light .clinical-calculator-content input:focus,.clinical-light .clinical-calculator-content select:focus {outline:2px solid #93c6ff;border-color:#75aefa;}
+.clinical-light .clinical-calculator-content button {transition:filter .18s,box-shadow .18s;}
+.clinical-light .clinical-calculator-content button:hover {filter:brightness(.97);}
+.clinical-light .clinical-calculator-content [class*="bg-teal-500"]:not([class*="bg-teal-500/"]),.clinical-light .clinical-calculator-content [class*="bg-blue-600"]:not([class*="bg-blue-600/"]) {background:#096be5;color:#fff;}
+.clinical-light #global-search-modal-backdrop {background:rgba(15,39,77,.55);}
+.clinical-light #global-search-modal-backdrop>div {box-shadow:0 24px 80px rgba(8,29,69,.22);}
+.clinical-light .clinical-calculator-shell {background:#fff;border:1px solid #e1eaf6;border-radius:21px;box-shadow:var(--clinical-shadow);padding:0;overflow:hidden;}
+.clinical-calculator-header {background:linear-gradient(115deg,#fff,#f1f7ff);padding:24px 30px;border-bottom:1px solid #e5ecf8;}
+.clinical-calculator-header h1 {font-size:clamp(24px,3vw,34px);}
+.clinical-tool-area {padding:24px 30px;}
+.clinical-light .clinical-status-warning {border:1px solid #f1d5a6;background:#fff8ed;color:#795522;border-radius:13px;padding:15px 18px;font-size:13px;line-height:1.6;}
+.clinical-light .clinical-status-warning strong {color:#8e611d;}
+.clinical-light .clinical-evidence-panel {background:#fff;border:1px solid #e1eaf6;border-radius:18px;box-shadow:var(--clinical-shadow);}
+.clinical-footer {background:#eff6ff;border-top:1px solid #dce9fa;color:#627b9c;}
+.clinical-footer a:hover {color:#0866df;}
+.clinical-footer h5,.clinical-footer strong {color:#1a345b;}
+.clinical-disclaimer {background:#fff8e9;border:1px solid #f4dfb8;color:#84612d;}
+
+@media(max-width:1190px){.clinical-hero-copy{width:63%;}.clinical-specialties-grid{grid-template-columns:repeat(4,1fr);}.clinical-hero-heading{font-size:clamp(36px,4.15vw,54px)}.clinical-popular-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.clinical-hero-art{width:48%;opacity:.4}.clinical-hero-art:before{background:linear-gradient(90deg,#e6f4ff 3%,transparent 85%)}.clinical-hero-copy{width:78%}.clinical-hero-inner{min-height:440px}.clinical-hero-heading{font-size:clamp(35px,5.7vw,56px)}.clinical-specialties-grid{grid-template-columns:repeat(3,1fr)}.clinical-tool-grid{grid-template-columns:repeat(2,1fr)}.clinical-hero-stats{max-width:610px}}
+@media(max-width:640px){.clinical-header-inner{height:68px}.clinical-brand-name{font-size:16px}.clinical-brand-mark{width:39px;height:39px}.clinical-hero{border-radius:0 0 23px 23px}.clinical-hero-art{width:58%;opacity:.16}.clinical-hero-art:before{background:linear-gradient(90deg,#e8f6ff 8%,transparent 98%)}.clinical-hero-copy{width:100%}.clinical-hero-inner{padding-top:38px;padding-bottom:43px;min-height:0}.clinical-eyebrow{font-size:9px;letter-spacing:.05em;margin-bottom:15px}.clinical-hero-heading{font-size:37px}.clinical-hero-description{font-size:14px;line-height:1.65;margin-top:13px}.clinical-hero-search{min-height:55px;margin-top:20px;padding-left:14px}.clinical-hero-search>span:nth-child(2){font-size:12px}.clinical-hero-search-icon{width:18px}.clinical-search-cta{min-width:52px;height:44px}.clinical-hero-stats{gap:8px;margin-top:19px}.clinical-stat{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:9px 3px;min-height:94px;text-align:center;border-radius:12px}.clinical-stat-icon{width:32px;height:32px}.clinical-stat-icon svg{width:17px}.clinical-stat strong{font-size:21px}.clinical-stat small{font-size:10px}.clinical-page-sections{padding-top:23px}.clinical-section-heading{align-items:start}.clinical-section-heading h2{font-size:21px}.clinical-section-heading p{font-size:12px}.clinical-section-link{font-size:11px;white-space:normal}.clinical-specialties-grid{grid-template-columns:repeat(2,1fr);gap:9px}.clinical-specialty-card{min-height:125px}.clinical-popular-grid{grid-template-columns:1fr;gap:10px}.clinical-popular-card{min-height:105px}.clinical-catalog-panel{padding:12px}.clinical-filter-indicator{display:none}.clinical-tool-grid{grid-template-columns:1fr}.clinical-tool-card{min-height:160px}.clinical-calculator-header,.clinical-tool-area{padding:18px}.clinical-review-note{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.clinical-light *, .clinical-home *{transition:none!important;animation:none!important}}
+
+.clinical-light .clinical-calculator-header {background:linear-gradient(115deg,#fff,#edf6ff);box-shadow:var(--clinical-shadow);padding:24px 30px;}
+@media(max-width:640px){.clinical-light .clinical-calculator-header{padding:18px;}}

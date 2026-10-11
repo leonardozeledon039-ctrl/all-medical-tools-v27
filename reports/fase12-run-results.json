@@ -1,0 +1,26 @@
+{
+  "routing": {
+    "exit": 0,
+    "tail": "{\n  \"audit\": \"AST React routing + executable V27 registry; does NOT validate clinical accuracy\",\n  \"total\": 800,\n  \"executableV27\": 472,\n  \"staticallyClaimedButNotRegistered\": [],\n  \"staticallyUnrecognized\": [],\n  \"explicitV27\": 472,\n  \"viaReact\": 265,\n  \"genericFallback\": 63,\n  \"genericByStatus\": {\n    \"published\": 0,\n    \"draft\": 0,\n    \"needs-review\": 63,\n    \"null\": 0\n  },\n  \"limitations\": [\n    \"Some custom component routes may use dynamic conditions missed by this static analysis.\",\n    \"Presence of a React component does not establish a correct clinical formula.\"\n  ]\n}\n"
+  },
+  "engines": {
+    "exit": 0,
+    "tail": "{\n  \"engines\": 472,\n  \"invalidInputsRejected\": 2644,\n  \"errors\": 0,\n  \"warnings\": 0,\n  \"sampleErrors\": []\n}\n"
+  },
+  "imports": {
+    "exit": 0,
+    "tail": "{\n  \"sourceFiles\": 177,\n  \"relativeImports\": 325,\n  \"issueCount\": 0,\n  \"sample\": []\n}\n"
+  },
+  "syntax": {
+    "exit": 0,
+    "tail": "{\"checked\":177,\"syntaxErrors\":0}\n"
+  },
+  "matrix": {
+    "exit": 0,
+    "tail": "{\n  \"notice\": \"Cobertura de código NO equivale a seguridad o certificación clínica.\",\n  \"registered\": 800,\n  \"structurallyConnected\": 737,\n  \"explicitEngines\": 472,\n  \"olderComponents\": 265,\n  \"pendingEngine\": 63,\n  \"clinicallyApproved\": 0,\n  \"indexable\": 0,\n  \"unreviewed\": 800\n}\n"
+  },
+  "clinical": {
+    "exit": 0,
+    "tail": "Static audit written: reports/clinical-readiness.json; SEO approved: 0; fallback: true\n"
+  }
+}

@@ -1,0 +1,33 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
+import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';
+const root=dirname(dirname(fileURLToPath(import.meta.url))),dst=mkdtempSync('/tmp/amt-v27-u-');
+process.on('exit',()=>rmSync(dst,{recursive:true,force:true}));
+execFileSync('tsc',['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts'],{cwd:root,timeout:30000});writeFileSync(join(dst,'package.json'),'{'+'"type":"commonjs"'+'}');
+const {calculateExpanded:calc,EXPANDED_V27}=createRequire(import.meta.url)(join(dst,'expandedV27.js'));
+const near=(x,y)=>assert.ok(Math.abs(x-y)<1e-7,`${x} != ${y}`);
+test('CCI 10000 a 30000 µL, SC 1.8, dosis 3e11 =>12000',()=>near(calc('incremento-corregido-plaquetas-cci',{pre:10,post:30,bsa:1.8,dose:3}).value,12000));
+test('CCI tras descenso plaquetario puede ser negativo',()=>near(calc('incremento-corregido-plaquetas-cci',{pre:50,post:40,bsa:2,dose:4}).value,-5000));
+test('CCI impide dosis cero',()=>assert.throws(()=>calc('incremento-corregido-plaquetas-cci',{pre:10,post:30,bsa:1.8,dose:0})));
+test('CCI no admite recuento negativo',()=>assert.throws(()=>calc('incremento-corregido-plaquetas-cci',{pre:-1,post:30,bsa:1.8,dose:3})));
+test('Nadler masculino 1.8m 75kg',()=>near(calc('volumen-sanguineo-total-nadler',{sex:1,height:1.8,weight:75}).value,.3669*1.8**3+.03219*75+.6041));
+test('Nadler femenino 1.6m 60kg',()=>near(calc('volumen-sanguineo-total-nadler',{sex:2,height:1.6,weight:60}).value,.3561*1.6**3+.03308*60+.1833));
+test('Nadler rechaza coeficiente sexo distinto 1/2',()=>assert.throws(()=>calc('volumen-sanguineo-total-nadler',{sex:3,height:1.7,weight:60})));
+test('Linfocitos absolutos 8k 25% =2000/uL',()=>near(calc('recuento-absoluto-linfocitos-alc',{wbc:8,fraction:25}).value,2000));
+test('Eosinófilos absolutos 10k 3% =300/uL',()=>near(calc('recuento-absoluto-eosinofilos-aec',{wbc:10,fraction:3}).value,300));
+test('ALC 0% =0',()=>near(calc('recuento-absoluto-linfocitos-alc',{wbc:5,fraction:0}).value,0));
+test('Diferencial porcentual mayor de 100 inválido',()=>assert.throws(()=>calc('recuento-absoluto-eosinofilos-aec',{wbc:10,fraction:120})));
+test('Reticulocitos 5 millones/uL al 2% =100000/uL',()=>near(calc('recuento-absoluto-reticulocitos',{rbc:5,fraction:2}).value,100000));
+test('Reticulocitos rechaza RBC negativo',()=>assert.throws(()=>calc('recuento-absoluto-reticulocitos',{rbc:-1,fraction:2})));
+test('Shine-Lal MCV 60 MCH 20 =720',()=>near(calc('indice-shine-lal-talasemia',{mcv:60,mch:20}).value,720));
+test('Shine-Lal evita MCH cero',()=>assert.throws(()=>calc('indice-shine-lal-talasemia',{mcv:60,mch:0})));
+test('Green King 70^2×15/(10×100)=73.5',()=>near(calc('indice-green-king-talasemia',{mcv:70,rdw:15,hb:10}).value,73.5));
+test('Green King Hb cero inválida',()=>assert.throws(()=>calc('indice-green-king-talasemia',{mcv:70,rdw:15,hb:0})));
+test('QUICKI insulina 10 y glucosa 100 = 1/3',()=>near(calc('indice-quicki-sensibilidad-insulina',{ins:10,glu:100}).value,1/3));
+test('QUICKI insulina cero inválida',()=>assert.throws(()=>calc('indice-quicki-sensibilidad-insulina',{ins:0,glu:100})));
+test('HOMA beta insulina 10, glucosa 5.5 mmol =>100%',()=>near(calc('homa-beta-funcion-pancreatica',{ins:10,glummol:5.5}).value,100));
+test('HOMA beta rechaza glucosa 3.5 y menores',()=>assert.throws(()=>calc('homa-beta-funcion-pancreatica',{ins:10,glummol:3.5})));
+test('Nueve motores contienen explicación, unidad, referencia HTTPS',()=>{
+ const slugs=['incremento-corregido-plaquetas-cci','volumen-sanguineo-total-nadler','recuento-absoluto-linfocitos-alc','recuento-absoluto-eosinofilos-aec','recuento-absoluto-reticulocitos','indice-shine-lal-talasemia','indice-green-king-talasemia','indice-quicki-sensibilidad-insulina','homa-beta-funcion-pancreatica'];
+ for (const slug of slugs){const spec=EXPANDED_V27[slug];assert.ok(spec,slug);assert.ok(spec.formula.length>10);assert.ok(spec.unit);assert.match(spec.source,/^https:\/\//);}
+});

@@ -1,0 +1,317 @@
+{
+  "aclaramiento-dosis-litio": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "El litio exige mediciones seriadas a tiempo correcto, función renal, interacciones y valoración toxicológica; una dosis basada solo en aclaramiento puede causar toxicidad grave.",
+    "reference": ""
+  },
+  "ajuste-farmacos-intervalos-aclaramiento": {
+    "category": "investigacion_pendiente",
+    "reason": "No se ha conseguido verificar por completo el algoritmo y su aplicabilidad actual.",
+    "reference": ""
+  },
+  "alcalinizacion-urinaria-bicarbonato": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Alcalinización urinaria con bicarbonato requiere protocolo de intoxicaciones, potasio, estado de volumen, pH arterial/urinario y seguimiento estrecho; no ofrecer un bolo o goteo automático.",
+    "reference": ""
+  },
+  "atropina-pralidoxima-organofosforados": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Atropinización y pralidoxima se titulan a respuesta clínica y tipo de organofosforado, con soporte de vía aérea. Esquemas cambian por protocolo y edad; no fórmula genérica única.",
+    "reference": ""
+  },
+  "bicarbonato-reanimacion-paro-cardiaco": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Bicarbonato no es uso rutinario en paro cardíaco; depende de causas específicas y algoritmos de reanimación actualizados. No es seguro dar una dosis universal.",
+    "reference": ""
+  },
+  "bvas-v3-vasculitis-sistemica": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "cdasi-dermatomiositis-cutanea": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "cdr-clinical-dementia-rating": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "chant-score-pronostico-hic": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "columbia-suicide-c-ssrs-cribado": {
+    "category": "formularios_y_escalas",
+    "reason": "La evaluación de riesgo suicida requiere entrevista validada y manejo profesional; no debe generar un diagnóstico automático.",
+    "reference": "https://cssrs.columbia.edu/"
+  },
+  "correccion-presion-intraocular-paquimetria": {
+    "category": "datos_externos_modelo",
+    "reason": "No existe una fórmula universal de corrección de presión intraocular por paquimetría que permita un resultado clínico fiable.",
+    "reference": "https://eyewiki.aao.org/The_Reliability_of_Intraocular_Pressure_Measurements"
+  },
+  "corticoides-inhalados-equivalencia": {
+    "category": "investigacion_pendiente",
+    "reason": "No se ha conseguido verificar por completo el algoritmo y su aplicabilidad actual.",
+    "reference": ""
+  },
+  "criterios-beers-farmacos-inapropiados": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "criterios-stopp-start-v3-geriatria": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "curvas-fenton-prematuros": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "dosis-maxima-anestesicos-locales": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "No hay una dosis máxima única para todos los anestésicos locales: cambian sal, formulación, mezcla, sitio de infiltración, epinefrina, peso y absorción; riesgo de toxicidad sistémica LAST.",
+    "reference": ""
+  },
+  "emse-score-mortalidad-epilepsia": {
+    "category": "criterio_complejo",
+    "reason": "Falta comprobar cada condición, exclusión y edición oficial del criterio clínico.",
+    "reference": ""
+  },
+  "escala-depresion-posparto-edimburgo": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "escala-edss-esclerosis-multiple": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "escala-sad-persons-suicidio": {
+    "category": "formularios_y_escalas",
+    "reason": "NICE NG225 indica no usar escalas de riesgo para predecir suicidio o decidir tratamiento, ingreso o alta. No publicar predicciones de riesgo basadas en SAD PERSONS.",
+    "reference": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations"
+  },
+  "escala-sangrado-pti-itp": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "flumazenil-sobredosis-benzodiacepinas": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Flumazenil puede precipitar convulsiones o abstinencia en dependencia a benzodiacepinas y coingesta proconvulsivante. Requiere evaluación toxicológica y criterios de exclusión.",
+    "reference": ""
+  },
+  "formula-hoffer-q-lente-intraocular": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "formula-srk-t-lente-intraocular": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "frax-riesgo-fractura-osteoporosis": {
+    "category": "datos_externos_modelo",
+    "reason": "FRAX requiere modelo regional autorizado; no se debe reemplazar por un riesgo genérico.",
+    "reference": "https://frax.shef.ac.uk/FRAX/"
+  },
+  "imc-pediatrico-z-score": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "indice-demeester-phmetria-esofagica": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "indice-gravedad-epistaxis-coakley": {
+    "category": "criterio_complejo",
+    "reason": "Falta comprobar cada condición, exclusión y edición oficial del criterio clínico.",
+    "reference": ""
+  },
+  "inventario-depresion-beck-bdi-ii": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "knee-society-score-kss": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "mna-evaluacion-nutricional-geriatrica": {
+    "category": "formularios_y_escalas",
+    "reason": "Cuestionario MNA: se necesita la versión oficial y los permisos aplicables antes de reproducir sus preguntas.",
+    "reference": "https://www.mna-elderly.com/"
+  },
+  "moca-test-deterioro-cognitivo": {
+    "category": "formularios_y_escalas",
+    "reason": "Instrumento MoCA: requiere respetar el control de versiones, formación y derechos del titular.",
+    "reference": "https://mocacognition.com/"
+  },
+  "nomograma-bhutani-ictericia-neonatal": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "nomograma-done-salicilatos": {
+    "category": "datos_externos_modelo",
+    "reason": "El nomograma de Done no es fiable para interpretar concentraciones de salicilato en intoxicación aguda o crónica. Se preserva como ficha histórica sin cálculo.",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4371029/"
+  },
+  "nomograma-hartford-aminoglucosidos": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Nomograma Hartford solo aplica a aminoglucósido concreto, dosis extendida y condiciones de farmacocinética definidas; hace falta protocolo local, hora exacta de extracción y exclusiones (embarazo, ascitis, función renal inestable, etc.). No usar en cualquier régimen.",
+    "reference": ""
+  },
+  "obstruccion-intestinal-maligna-paliativa": {
+    "category": "criterio_complejo",
+    "reason": "Falta comprobar cada condición, exclusión y edición oficial del criterio clínico.",
+    "reference": ""
+  },
+  "percentiles-presion-arterial-pediatrica-aap": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "potasio-corregido-cetoacidosis": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "No se identifica una corrección universal y clínicamente segura del potasio sérico en cetoacidosis. El manejo depende de medición seriada, ECG, función renal, diuresis, insulina y protocolo.",
+    "reference": ""
+  },
+  "prediccion-bacteriemia-itu-febril": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "prediccion-enterobacterias-carbapenemasas": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "protocolo-snap-n-acetilcisteina": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "El protocolo SNAP (dos bolsas) depende de elegibilidad, diluyente, normas regionales y controles temporales. No se debe transformar la pauta de 3 bolsas de NAC en SNAP sin validar su documento original.",
+    "reference": ""
+  },
+  "protocolo-sulfato-magnesio-zuspan": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Sulfato de magnesio en eclampsia requiere vía de infusión, producto, función renal, reflejos, respiración, magnesemia y monitorización institucional; riesgo de toxicidad y paro respiratorio.",
+    "reference": ""
+  },
+  "regla-parikh-wahl-fpp": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "relacion-insulina-glucosa-insulinoma": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "La relación aislada insulina/glucosa no diagnostica insulinoma; requiere evaluación bioquímica durante hipoglucemia documentada (insulina, péptido C, proinsulina, cetonas y fármacos).",
+    "reference": "https://www.endocrine.org/clinical-practice-guidelines/adult-hypoglycemic-disorders"
+  },
+  "rescate-lipidico-last-anestesicos-locales": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Emulsión lipídica para LAST pertenece a protocolo de reanimación especializado con escalamiento, dosis máximas y equipo disponible; debe cotejarse con la lista ASRA vigente y entrenamiento.",
+    "reference": ""
+  },
+  "reversion-andexanet-alfa-apixaban-rivaroxaban": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Alerta FDA 22/12/2025: aumento de tromboembolias graves/fatales y finalización de ventas en EE. UU. de Andexxa. No ofrecer calculadora automática; revisar disponibilidad y alternativas en la jurisdicción con hematología.",
+    "reference": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication"
+  },
+  "riesgo-neumonia-aspiracion-marik": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "riesgo-pseudomonas-bronquiectasias": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "sad-persons-modificado": {
+    "category": "investigacion_pendiente",
+    "reason": "No existe una única versión universal validada del SAD PERSONS modificado; además, su rendimiento para predicción individual es limitado.",
+    "reference": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations"
+  },
+  "score-compresion-medular-maligna": {
+    "category": "criterio_complejo",
+    "reason": "Falta comprobar cada condición, exclusión y edición oficial del criterio clínico.",
+    "reference": ""
+  },
+  "score-crib-ii-prematuros": {
+    "category": "formularios_y_escalas",
+    "reason": "El repositorio del formulario CRIB II declara CC BY-NC 3.0 (no comercial) y la tabla sexo/peso/gestación no está completa en el material recuperado. No incluir motor comercial sin versión y permiso verificables.",
+    "reference": "https://www.medical-data-models.org/28638?lang=es"
+  },
+  "score-ds-gpa-especifico-tumor": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "score-kess-estrenimiento": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "score-pops-triage-pediatrico": {
+    "category": "datos_externos_modelo",
+    "reason": "Se identificó la tabla POPS v1.2 de 2015; está bajo Creative Commons BY-NC-SA 4.0, no habilita su reutilización comercial sin permiso. No integrar el instrumento ni sus tablas en allmedicaltools.com sin licencia compatible.",
+    "reference": "https://njl-admin.nihr.ac.uk/document/download/2033373"
+  },
+  "score-prediccion-recurrencia-cdi": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "score-pronostico-absceso-cerebral": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "score-pronostico-meningitis-bacteriana": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  },
+  "score-tromboembolismo-cirugia-bariatrica": {
+    "category": "criterio_complejo",
+    "reason": "Falta comprobar cada condición, exclusión y edición oficial del criterio clínico.",
+    "reference": ""
+  },
+  "score-viena-recurrencia-etv": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": "https://www.viennapredictionmodel.at/"
+  },
+  "sdi-slicc-acr-dano-lupus": {
+    "category": "formularios_y_escalas",
+    "reason": "Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.",
+    "reference": ""
+  },
+  "terapia-hiet-sobredosis-betabloqueantes": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "Insulina a altas dosis en intoxicación por betabloqueantes es terapia intensiva con glucosa/potasio seriados, accesos e infusiones personalizadas; peligro de hipoglucemia e hipopotasemia.",
+    "reference": ""
+  },
+  "titulacion-insulina-basal-treat-to-target": {
+    "category": "dosificacion_y_medicacion",
+    "reason": "La titulación necesita esquema concreto, registros de glucosa, hipoglucemias, tipo de insulina, objetivos individuales y protocolo validado. Un algoritmo genérico no es seguro.",
+    "reference": ""
+  },
+  "umbrales-fototerapia-aap-2022": {
+    "category": "datos_externos_modelo",
+    "reason": "Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas.",
+    "reference": ""
+  }
+}

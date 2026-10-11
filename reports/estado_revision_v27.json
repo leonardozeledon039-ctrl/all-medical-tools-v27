@@ -1,0 +1,158 @@
+{
+  "lotes": [
+    {
+      "archivo": "batch10_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch11_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch12_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch13_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch14_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch15_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch16_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch17_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch18_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch19_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch1_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch20_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch21_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch22_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch23_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch24_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch25_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch26_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch27_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch28_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch29_entries.ts",
+      "entradas": 25,
+      "ids": 25
+    },
+    {
+      "archivo": "batch2_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch30_entries.ts",
+      "entradas": 9,
+      "ids": 9
+    },
+    {
+      "archivo": "batch3_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch4_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch5_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch6_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch7_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch8_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    },
+    {
+      "archivo": "batch9_entries.ts",
+      "entradas": 0,
+      "ids": 0
+    }
+  ],
+  "total_entradas_lotes": 359,
+  "fallback_generico_presente": true,
+  "lista_seo_aprobada": [],
+  "nota": "Conteo estático; no demuestra cálculo correcto ni validación clínica."
+}

@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
+import {join,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const root=dirname(dirname(fileURLToPath(import.meta.url))),dst=mkdtempSync('/tmp/amt-v27-t-');
+process.on('exit',()=>rmSync(dst,{recursive:true,force:true}));
+execFileSync('tsc',['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts'],{cwd:root,timeout:30000});
+writeFileSync(join(dst,'package.json'),'{"type":"commonjs"}');
+const {calculateExpanded:calc,EXPANDED_V27}=createRequire(import.meta.url)(join(dst,'expandedV27.js'));
+const feua={u:50,s:5,ucr:100,scr:1};
+const femg={u:2,s:2,ucr:100,scr:1};
+const fepo={u:10,s:4,ucr:100,scr:1};
+const fek={u:40,s:4,ucr:100,scr:1};
+const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-8,`${actual} != ${expected}`);
+test('FEUA 50×1/(5×100)×100 = 10%',()=>close(calc('feua-fraccion-excretada-acido-urico',feua).value,10));
+test('FEUA urato urinario 0 produce 0',()=>close(calc('feua-fraccion-excretada-acido-urico',{...feua,u:0}).value,0));
+test('FEUA prohíbe denominador cero',()=>assert.throws(()=>calc('feua-fraccion-excretada-acido-urico',{...feua,s:0})));
+test('FEUA rechaza muestra negativa',()=>assert.throws(()=>calc('feua-fraccion-excretada-acido-urico',{...feua,u:-2})));
+test('FEUA rechaza NaN y entradas ausentes',()=>{assert.throws(()=>calc('feua-fraccion-excretada-acido-urico',{...feua,u:NaN}));assert.throws(()=>calc('feua-fraccion-excretada-acido-urico',{u:50,s:5,ucr:100}));});
+test('FEMg factor plasmático ultrafiltrable 0.7',()=>close(calc('femg-fraccion-excretada-magnesio',femg).value,100/70));
+test('FEMg Mg urinario cero produce cero',()=>close(calc('femg-fraccion-excretada-magnesio',{...femg,u:0}).value,0));
+test('FEMg rechaza Mg plasma cero',()=>assert.throws(()=>calc('femg-fraccion-excretada-magnesio',{...femg,s:0})));
+test('TRP 97.5% cuando FEPO4 = 2.5%',()=>{const r=calc('fepo4-reabsorcion-tubular-fosfato',fepo);close(r.value,97.5);assert.match(r.secondary,/FEPO4.*2\.50/);});
+test('TRP 100% ante fosfaturia cero',()=>close(calc('fepo4-reabsorcion-tubular-fosfato',{...fepo,u:0}).value,100));
+test('TRP no confunde TRP con FEPO4 en título de resultado',()=>assert.match(calc('fepo4-reabsorcion-tubular-fosfato',fepo).unit,/TRP/));
+test('TRP rechaza creatinina sérica infinita',()=>assert.throws(()=>calc('fepo4-reabsorcion-tubular-fosfato',{...fepo,scr:Infinity})));
+test('FEK potasio 40 y plasma 4 produce 10%',()=>close(calc('fek-fraccion-excretada-potasio',fek).value,10));
+test('FEK potasio negativo inválido',()=>assert.throws(()=>calc('fek-fraccion-excretada-potasio',{...fek,u:-1})));
+test('Baux sin inhalación: 40+30=70',()=>close(calc('score-baux-revisado-quemaduras',{age:40,tbsa:30,inhale:0}).value,70));
+test('Baux con inhalación: 40+30+17=87',()=>close(calc('score-baux-revisado-quemaduras',{age:40,tbsa:30,inhale:1}).value,87));
+test('Baux solo admite inhalación binaria',()=>assert.throws(()=>calc('score-baux-revisado-quemaduras',{age:40,tbsa:30,inhale:2})));
+test('Baux requiere adulto según interfaz',()=>assert.throws(()=>calc('score-baux-revisado-quemaduras',{age:12,tbsa:30,inhale:0})));
+test('Baux no equivale a probabilidad individual',()=>assert.match(calc('score-baux-revisado-quemaduras',{age:40,tbsa:30,inhale:1}).note,/NO una probabilidad/));
+test('ABC/2 5×3×2/2 = 15 mL',()=>close(calc('volumen-hematoma-cerebral-abc2',{a:5,b:3,c:2}).value,15));
+test('ABC/2 pequeños diámetros produce valor finito',()=>close(calc('volumen-hematoma-cerebral-abc2',{a:1,b:1,c:1}).value,0.5));
+test('ABC/2 rechaza dimensión cero',()=>assert.throws(()=>calc('volumen-hematoma-cerebral-abc2',{a:5,b:0,c:2})));
+test('ABC/2 rechaza dimensión negativa',()=>assert.throws(()=>calc('volumen-hematoma-cerebral-abc2',{a:5,b:3,c:-2})));
+test('ABC/2 advierte sobre geometría irregular',()=>assert.match(calc('volumen-hematoma-cerebral-abc2',{a:5,b:3,c:2}).note,/irregulares/));
+test('Seis motores tienen fuentes identificables e inputs',()=>{
+ for (const slug of ['feua-fraccion-excretada-acido-urico','femg-fraccion-excretada-magnesio','fepo4-reabsorcion-tubular-fosfato','fek-fraccion-excretada-potasio','score-baux-revisado-quemaduras','volumen-hematoma-cerebral-abc2']){
+  const spec=EXPANDED_V27[slug];assert.ok(spec.inputs.length>=3);assert.match(spec.source,/^https:\/\//);assert.ok(spec.note.length>40);
+ }
+});

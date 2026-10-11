@@ -1,0 +1,26 @@
+{
+  "checked": 265,
+  "uniqueSlugs": 265,
+  "mapped": 265,
+  "sourceResolved": 265,
+  "staticMapped": 21,
+  "reviewFlags": 244,
+  "routeBlockers": 0,
+  "clinicalApproved": 0,
+  "heldLegacyModels": 4,
+  "activeLegacyInterfaces": 261,
+  "pending63Unchanged": 63,
+  "flagCounts": {
+    "CALCULATION_LOGIC_INLINE": 10,
+    "EMPTY_NUMBER_COERCED_TO_ZERO": 60,
+    "NO_FORM_INPUTS_DETECTED": 8,
+    "NO_UI_RANGE_OR_FINITE_CHECK_DETECTED": 210,
+    "BACKEND_ACKNOWLEDGES_APPROXIMATION": 3,
+    "CLINICAL_MODEL_MISMATCH_SUSPENDED": 4
+  },
+  "limitations": [
+    "Un test estático puede localizar componentes y patrones de error; no valida modelos clínicos, puntuaciones, tablas, licencias ni resultados.",
+    "Un componente puede producir resultados incorrectos aunque no tenga alertas estáticas.",
+    "El código registrado como fuente debe validarse con casos de referencia independientes y fuentes originales."
+  ]
+}

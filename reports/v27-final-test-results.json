@@ -1,0 +1,135 @@
+{
+  "new": {
+    "exit_code": 0,
+    "tests": 43,
+    "pass": 43,
+    "fail": 0,
+    "tail": [
+      "# suites 0",
+      "# pass 43",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 248.281415"
+    ]
+  },
+  "latest": {
+    "exit_code": 0,
+    "tests": 353,
+    "pass": 353,
+    "fail": 0,
+    "tail": [
+      "# suites 0",
+      "# pass 353",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 8359.323726"
+    ]
+  },
+  "legacy": {
+    "exit_code": 0,
+    "tests": null,
+    "pass": null,
+    "fail": null,
+    "tail": [
+      "",
+      "> react-example@0.0.0 test:recovered",
+      "> node scripts/test-recovered-v27.mjs",
+      "",
+      "{\"engines\":114,\"fixtureTests\":114,\"passes\":244,\"failures\":0}"
+    ]
+  },
+  "safety": {
+    "exit_code": 0,
+    "tests": 4,
+    "pass": 4,
+    "fail": 0,
+    "tail": [
+      "# suites 0",
+      "# pass 4",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 56.36296"
+    ]
+  },
+  "router-safety": {
+    "exit_code": 0,
+    "tests": 5,
+    "pass": 5,
+    "fail": 0,
+    "tail": [
+      "# suites 0",
+      "# pass 5",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 52.859008"
+    ]
+  },
+  "routing-identity": {
+    "exit_code": 0,
+    "tests": 19,
+    "pass": 19,
+    "fail": 0,
+    "tail": [
+      "# suites 0",
+      "# pass 19",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 59.874642"
+    ]
+  },
+  "routing-audit": {
+    "exit_code": 0,
+    "tests": null,
+    "pass": null,
+    "fail": null,
+    "tail": [
+      "    \"null\": 0",
+      "  },",
+      "  \"limitations\": [",
+      "    \"Some custom component routes may use dynamic conditions missed by this static analysis.\",",
+      "    \"Presence of a React component does not establish a correct clinical formula.\"",
+      "  ]",
+      "}"
+    ]
+  },
+  "coverage-audit": {
+    "exit_code": 0,
+    "tests": null,
+    "pass": null,
+    "fail": null,
+    "tail": [
+      "  \"pendingCsv\": \"reports/v27-remaining-batches19-30.csv\",",
+      "  \"limitations\": [",
+      "    \"A listed calculator can still be incorrect; no user interface/clinical reference verification is implied.\",",
+      "    \"Prior batches 0–18 still require independent clinical auditing; component routing alone is not validation.\",",
+      "    \"The registry contains catalog entries; some tools are educational resources, not numerical calculators.\"",
+      "  ]",
+      "}"
+    ]
+  },
+  "preflight": {
+    "exit_code": 1,
+    "tests": null,
+    "pass": null,
+    "fail": null,
+    "tail": [
+      " - 195 herramientas siguen cayendo en interfaz genérica sin cálculo específico.",
+      " - El HTML inicial tiene noindex: Google no debe indexarlo.",
+      " - La lista de rutas clínicamente aprobadas para indexar está vacía.",
+      " - No existe node_modules en esta copia para comprobar npm run build.",
+      " - No se ha verificado el paquete de producción dist/index.html.",
+      " - Falta auditoría clínica independiente documentada de cada motor (fórmulas, dosis, rangos, citas).",
+      " - Falta confirmación de licencia/permiso de publicación de cuestionarios y escalas restringidas."
+    ]
+  }
+}

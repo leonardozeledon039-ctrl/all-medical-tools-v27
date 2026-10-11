@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
+import { join } from 'node:path';
+const require=createRequire(import.meta.url);
+let ts;
+try{ts=require('typescript');}catch{ts=require(join(execFileSync('npm',['root','-g'],{encoding:'utf8'}).trim(),'typescript'));}
+const src=readFileSync(new URL('../src/calculators/fluids.ts',import.meta.url),'utf8');
+const js=ts.transpileModule(src,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+const exports={};new Function('exports',js)(exports);
+const {calculateUrineOutput:u,calculateFluidBalance:b}=exports;
+let n=0;const test=(name,fn)=>{fn();n++;console.log('PASS '+name)};
+test('diuresis 600mL/8h/75kg',()=>assert.deepEqual(u(600,8,75),{mlPerHour:75,mlKgHour:1}));
+test('diuresis sin peso',()=>assert.deepEqual(u(100,2),{mlPerHour:50,mlKgHour:null}));
+test('diuresis cero',()=>assert.equal(u(0,8,80).mlKgHour,0));
+test('rechaza tiempo cero',()=>assert.equal(u(10,0,80),null));
+test('rechaza peso negativo',()=>assert.equal(u(10,2,-5),null));
+test('rechaza infinito',()=>assert.equal(u(Infinity,2,80),null));
+test('balance positivo',()=>assert.deepEqual(b([500,1000],[600,200]),{intake:1500,output:800,net:700}));
+test('balance negativo',()=>assert.equal(b([100],[400]).net,-300));
+test('balance cero',()=>assert.equal(b([0,0],[0,0]).net,0));
+test('rechaza negativo',()=>assert.equal(b([-1],[2]),null));
+test('rechaza NaN',()=>assert.equal(b([NaN],[2]),null));
+test('rechaza desbordamiento de diuresis',()=>assert.equal(u(1e308,1e-308,1),null));
+test('rechaza desbordamiento de suma de ingresos',()=>assert.equal(b([1e308,1e308],[0]),null));
+test('rechaza desbordamiento de cociente por peso',()=>assert.equal(u(1e308,1,1e-308),null));
+console.log(`TOTAL ${n}/${n} OK`);

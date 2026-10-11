@@ -1,0 +1,21 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
+import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';
+const root=dirname(dirname(fileURLToPath(import.meta.url)));const dest=mkdtempSync('/tmp/amt-v27-p-');
+process.on('exit',()=>rmSync(dest,{force:true,recursive:true}));
+execFileSync('tsc',['--target','ES2022','--module','commonjs','--moduleResolution','node','--strict','--skipLibCheck','--outDir',dest,'src/calculators/expandedV27.ts'],{cwd:root,timeout:30000});
+writeFileSync(join(dest,'package.json'),' {"type":"commonjs"} ');
+const {calculateExpanded,EXPANDED_V27}=createRequire(import.meta.url)(join(dest,'expandedV27.js'));
+const mgd='disfuncion-glandulas-meibomio-mgd',kern='clasificacion-kernahan-labio-paladar-hendido';
+const val=(s,change)=>calculateExpanded(s,Object.assign(Object.fromEntries(EXPANDED_V27[s].inputs.map(x=>[x.key,0])),change));
+test('MGD sin hallazgos = 0 descriptivo',()=>assert.equal(val(mgd,{}).value,0));
+test('MGD con cuatro dominios 3 = 12',()=>assert.equal(val(mgd,{margin:3,express:3,quality:3,dropout:3}).value,12));
+test('MGD rechaza categorías fuera de definiciones',()=>assert.throws(()=>val(mgd,{quality:4})));
+test('MGD advierte ausencia de umbral universal',()=>assert.match(val(mgd,{}).note,/NO existe un umbral universal/i));
+test('Kernahan sin zonas = 0 segmentos sin afectación',()=>assert.equal(val(kern,{}).value,0));
+test('Kernahan labio derecho + premaxila derecha + blando = 3',()=>{
+ const v=val(kern,{z1:1,z3:1,z9:1});assert.equal(v.value,3);assert.match(v.secondary,/paladar blando/i);
+});
+test('Kernahan no es índice de gravedad',()=>assert.match(val(kern,{}).note,/no calculadora de severidad/i));
+test('Kernahan rechaza valores no binarios',()=>assert.throws(()=>val(kern,{z8:2})));

@@ -1,0 +1,8 @@
+{
+  "audit": "Static schemas and NaN rejection; NOT clinical validation",
+  "checkedAt": "2026-10-11T06:12:07.669Z",
+  "engines": 472,
+  "invalidInputsRejected": 2644,
+  "errors": [],
+  "warnings": []
+}

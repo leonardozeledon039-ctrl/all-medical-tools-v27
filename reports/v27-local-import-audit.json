@@ -1,0 +1,6 @@
+{
+  "kind": "Static import consistency check; not full TypeScript compilation",
+  "sourceFiles": 177,
+  "relativeImports": 326,
+  "issues": []
+}

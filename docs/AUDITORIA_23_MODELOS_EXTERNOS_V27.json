@@ -1,0 +1,232 @@
+[
+  {
+    "id": "tool-amt-611",
+    "slug": "indice-demeester-phmetria-esofagica",
+    "status": "blocked",
+    "reason_code": "validated_components_required",
+    "required_evidence": "Exige seis métricas y método original de ponderación; no sumar métricas crudas.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-657",
+    "slug": "score-pronostico-meningitis-bacteriana",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-664",
+    "slug": "score-prediccion-recurrencia-cdi",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-666",
+    "slug": "prediccion-bacteriemia-itu-febril",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-667",
+    "slug": "riesgo-pseudomonas-bronquiectasias",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-671",
+    "slug": "riesgo-neumonia-aspiracion-marik",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-674",
+    "slug": "prediccion-enterobacterias-carbapenemasas",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-727",
+    "slug": "frax-riesgo-fractura-osteoporosis",
+    "status": "blocked",
+    "reason_code": "external_authorized",
+    "required_evidence": "Modelo dependiente de país y licencia; no sustituir por ecuación genérica.",
+    "source_from_inventory": "https://frax.shef.ac.uk/FRAX/",
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-744",
+    "slug": "curvas-fenton-prematuros",
+    "status": "blocked",
+    "reason_code": "growth_dataset_required",
+    "required_evidence": "Exige curvas originales por sexo, variable y edad gestacional.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-749",
+    "slug": "nomograma-bhutani-ictericia-neonatal",
+    "status": "blocked",
+    "reason_code": "historical_table",
+    "required_evidence": "No confundir estratificación histórica Bhutani con umbrales AAP 2022.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-750",
+    "slug": "umbrales-fototerapia-aap-2022",
+    "status": "blocked",
+    "reason_code": "official_tables_required",
+    "required_evidence": "Exige edad en horas, gestación y factores de neurotoxicidad; no interpolar sin tablas aprobadas.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-751",
+    "slug": "percentiles-presion-arterial-pediatrica-aap",
+    "status": "blocked",
+    "reason_code": "reference_tables_required",
+    "required_evidence": "Exige sexo, edad y percentil de talla y tablas AAP oficiales.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-764",
+    "slug": "imc-pediatrico-z-score",
+    "status": "blocked",
+    "reason_code": "lms_dataset_required",
+    "required_evidence": "Exige tabla LMS completa por sexo y edad con procedencia y control de versión.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-775",
+    "slug": "score-pops-triage-pediatrico",
+    "status": "blocked",
+    "reason_code": "commercial_license_required",
+    "required_evidence": "Tabla identificada con licencia no comercial; requiere permiso para web monetizada.",
+    "source_from_inventory": "https://njl-admin.nihr.ac.uk/document/download/2033373",
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-800",
+    "slug": "regla-parikh-wahl-fpp",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-880",
+    "slug": "score-ds-gpa-especifico-tumor",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-945",
+    "slug": "nomograma-done-salicilatos",
+    "status": "blocked",
+    "reason_code": "historical_not_for_clinical_use",
+    "required_evidence": "Nomograma histórico no adecuado para intoxicaciones con cinética variable.",
+    "source_from_inventory": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4371029/",
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-998",
+    "slug": "correccion-presion-intraocular-paquimetria",
+    "status": "blocked",
+    "reason_code": "not_valid_universal",
+    "required_evidence": "No existe corrección universal validada para decisión clínica.",
+    "source_from_inventory": "https://eyewiki.aao.org/The_Reliability_of_Intraocular_Pressure_Measurements",
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-1010",
+    "slug": "formula-hoffer-q-lente-intraocular",
+    "status": "blocked",
+    "reason_code": "biometry_constants_required",
+    "required_evidence": "Requiere fórmula íntegra, constantes de lente y versión documentada.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-1011",
+    "slug": "formula-srk-t-lente-intraocular",
+    "status": "blocked",
+    "reason_code": "biometry_constants_required",
+    "required_evidence": "Requiere fórmula íntegra, constantes de lente y versión documentada.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-1101",
+    "slug": "score-viena-recurrencia-etv",
+    "status": "blocked",
+    "reason_code": "external_authorized",
+    "required_evidence": "Modelo original y calibración; comprobar permisos y versión.",
+    "source_from_inventory": "https://www.viennapredictionmodel.at/",
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-563",
+    "slug": "chant-score-pronostico-hic",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  },
+  {
+    "id": "tool-amt-585",
+    "slug": "score-pronostico-absceso-cerebral",
+    "status": "blocked",
+    "reason_code": "source_model_required",
+    "required_evidence": "Identificar publicación primaria, población, versión, coeficientes y licencia antes de implementar.",
+    "source_from_inventory": null,
+    "indexable": false,
+    "clinical_approval": false
+  }
+]

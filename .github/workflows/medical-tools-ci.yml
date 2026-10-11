@@ -1,0 +1,70 @@
+name: Verificar All Medical Tools V27 (vista previa, no uso clínico)
+
+on:
+  push:
+    branches: [main, actualizacion-v25-Copiar]
+  pull_request:
+    branches: [main, actualizacion-v25-Copiar]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Bun para usar el archivo de dependencias fijadas
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.2'
+      - name: Verificar manifiesto y lockfile
+        run: node scripts/doctor-build.mjs --manifest
+      - name: Instalar dependencias reproducibles
+        run: bun install --frozen-lockfile
+      - name: Verificar dependencias instaladas
+        run: npm run doctor:build
+      - name: Auditar identidad y cobertura del catálogo
+        run: |
+          npm run audit:v27
+          npm run audit:routing
+      - name: Auditar motores e importaciones locales
+        run: |
+          npm run audit:imports
+          npm run audit:engines
+          npm run audit:syntax
+          npm run audit:legacy
+          npm run audit:release-733
+          npm run test:legacy-265
+          npm run test:medical
+      - name: Comprobar interfaz clínica luminosa
+        run: npm run test:ui
+      - name: Comprobar TypeScript
+        run: npm run lint
+      - name: Ejecutar todas las pruebas TypeScript
+        run: npm test
+      - name: Ejecutar pruebas Node
+        run: node --import tsx --test tests/*.test.mjs
+      - name: Repetir pruebas de motores recuperados
+        run: npm run test:recovered
+      - name: Verificar metadatos y visibilidad de la versión beta
+        run: npm run test:release
+      - name: Probar prerender estático aislado sin afirmar compilación Vite
+        run: npm run test:prerender
+      - name: Compilar páginas estáticas
+        run: npm run build
+      - name: Revisar salida de vista previa (NO validación clínica)
+        run: npm run preflight:beta
+      - name: Guardar web compilada para revisión técnica
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: all-medical-tools-v27-preview-no-clinico
+          path: dist/
+          retention-days: 14

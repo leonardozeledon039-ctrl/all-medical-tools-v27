@@ -1,0 +1,63 @@
+{
+  "sessionLocalDate": "2026-10-10",
+  "origin": "V27 385/150",
+  "catalog": 800,
+  "uniqueIds": 800,
+  "uniqueSlugs": 800,
+  "enginesV27": 388,
+  "olderComponentsLinked": 265,
+  "pendingSpecificEngine": 147,
+  "newEngineSlugs": [
+    "score-phoenix-sepsis-pediatrica",
+    "score-peld-trasplante-pediatrico",
+    "colistina-conversion-ui-mg-cba"
+  ],
+  "legacyFunctionsEdited": [
+    "calculateBMI",
+    "calculateBSA",
+    "calculateIdealBodyWeight",
+    "calculateEnergyExpenditure",
+    "calculateWaistToHipRatio"
+  ],
+  "clinicalApprovals": 0,
+  "indexableRoutes": 0,
+  "tests": {
+    "test_v27_current": {
+      "passed": 433,
+      "failed": 0
+    },
+    "test_recovered": {
+      "checksPassed": 244,
+      "failed": 0
+    },
+    "legacy_anthropometry": {
+      "passed": 5,
+      "failed": 0
+    },
+    "medical": {
+      "passed": 11,
+      "failed": 0
+    },
+    "safety": {
+      "passed": 4,
+      "failed": 0
+    },
+    "routing_identity": {
+      "passed": 19,
+      "failed": 0
+    },
+    "release": {
+      "passed": 4,
+      "failed": 0
+    },
+    "invalidNumericRejections": 1911,
+    "schemaErrors": 0,
+    "verify_staging": "passed",
+    "lint": "blocked_missing_dependencies",
+    "npm_test": "blocked_missing_tsx",
+    "build": "blocked_missing_vite",
+    "preflight_beta": "blocked_missing_dist",
+    "preflight_publish": "blocked_8_conditions"
+  },
+  "status": "NOT_CLINICALLY_APPROVED_NOT_READY_FOR_PUBLIC_SEO"
+}

@@ -1,0 +1,43 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
+import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';
+const root=dirname(dirname(fileURLToPath(import.meta.url))),dst=mkdtempSync('/tmp/amt-v27-s-');
+process.on('exit',()=>rmSync(dst,{recursive:true,force:true}));
+execFileSync('tsc',['--strict','--target','ES2022','--module','commonjs','--moduleResolution','node','--skipLibCheck','--outDir',dst,'src/calculators/expandedV27.ts'],{cwd:root,timeout:30000});
+writeFileSync(join(dst,'package.json'),'{"type":"commonjs"}');
+const {calculateExpanded,EXPANDED_V27}=createRequire(import.meta.url)(join(dst,'expandedV27.js'));
+const calc=calculateExpanded;
+test('Balthazar CTSI 0 normal',()=>assert.equal(calc('indice-balthazar-ctsi-pancreatitis',{grade:0,necrosis:0}).value,0));
+test('Balthazar CTSI caso moderado 2+2=4',()=>assert.equal(calc('indice-balthazar-ctsi-pancreatitis',{grade:2,necrosis:2}).value,4));
+test('Balthazar CTSI grado máximo 4+6=10',()=>assert.equal(calc('indice-balthazar-ctsi-pancreatitis',{grade:4,necrosis:6}).value,10));
+test('Balthazar CTSI no permite necrosis con páncreas normal',()=>assert.throws(()=>calc('indice-balthazar-ctsi-pancreatitis',{grade:0,necrosis:2})));
+test('Balthazar CTSI no acepta grado 5',()=>assert.throws(()=>calc('indice-balthazar-ctsi-pancreatitis',{grade:5,necrosis:0})));
+test('Mortele 0 normal',()=>assert.equal(calc('mctsi-pancreatitis-mortele',{inflam:0,necrosis:0,extra:0}).value,0));
+test('Mortele 4+2+2=8 grave',()=>{const r=calc('mctsi-pancreatitis-mortele',{inflam:4,necrosis:2,extra:2});assert.equal(r.value,8);assert.match(r.secondary,/alto/);});
+test('Mortele 4+4+2=10',()=>assert.equal(calc('mctsi-pancreatitis-mortele',{inflam:4,necrosis:4,extra:2}).value,10));
+test('Mortele rechaza necrosis sin inflamación',()=>assert.throws(()=>calc('mctsi-pancreatitis-mortele',{inflam:0,necrosis:4,extra:0})));
+test('HAPS 3 favorables',()=>assert.equal(calc('haps-score-pancreatitis-leve',{exam:1,hct:1,creat:1}).value,1));
+test('HAPS un factor no favorable',()=>assert.equal(calc('haps-score-pancreatitis-leve',{exam:1,hct:0,creat:1}).value,0));
+test('HAPS no autoriza alta',()=>assert.match(calc('haps-score-pancreatitis-leve',{exam:1,hct:1,creat:1}).note,/no es diagnóstico|No es diagnóstico/i));
+test('HAPS rechaza opción 2',()=>assert.throws(()=>calc('haps-score-pancreatitis-leve',{exam:2,hct:1,creat:1})));
+test('Brecha fecal 290 - 2×(20+30) =190',()=>assert.equal(calc('brecha-osmotica-fecal',{na:20,k:30}).value,190));
+test('Brecha fecal 290 - 2×(100+20) =50',()=>assert.equal(calc('brecha-osmotica-fecal',{na:100,k:20}).value,50));
+test('Brecha fecal negativa no se clampa silenciosamente',()=>{const r=calc('brecha-osmotica-fecal',{na:150,k:20});assert.equal(r.value,-50);assert.match(r.secondary,/revisar muestra/);});
+test('Brecha fecal rechaza Na negativo',()=>assert.throws(()=>calc('brecha-osmotica-fecal',{na:-1,k:30})));
+test('Eckardt máximo 12',()=>assert.equal(calc('score-eckardt-acalasia',{loss:3,dys:3,reg:3,pain:3}).value,12));
+test('Eckardt cero sin síntomas',()=>assert.equal(calc('score-eckardt-acalasia',{loss:0,dys:0,reg:0,pain:0}).value,0));
+test('Eckardt mezcla de síntomas = 6',()=>assert.equal(calc('score-eckardt-acalasia',{loss:1,dys:2,reg:2,pain:1}).value,6));
+test('Eckardt rechaza respuesta fraccionaria',()=>assert.throws(()=>calc('score-eckardt-acalasia',{loss:1.1,dys:2,reg:2,pain:1})));
+test('APRI AST 80, ULN 40, plaquetas 200 =1',()=>assert.equal(calc('apri-indice-fibrosis-hepatica',{ast:80,uln:40,plt:200}).value,1));
+test('APRI ULN 1 y PLT 1 soportan positivos',()=>assert.equal(calc('apri-indice-fibrosis-hepatica',{ast:10,uln:1,plt:1}).value,1000));
+test('APRI cero plaquetas inválido',()=>assert.throws(()=>calc('apri-indice-fibrosis-hepatica',{ast:80,uln:40,plt:0})));
+test('ALBI bil 30 umol/L alb 34 g/L ≈ -1.915',()=>{const r=calc('albi-grade-hepatocarcinoma',{bilirubin:30,albumin:34});assert.ok(Math.abs(r.value-(-1.915))<.02);assert.match(r.secondary,/Grado ALBI 2/);});
+test('ALBI grado 1 y 3',()=>{
+ assert.match(calc('albi-grade-hepatocarcinoma',{bilirubin:10,albumin:45}).secondary,/Grado ALBI 1/);
+ assert.match(calc('albi-grade-hepatocarcinoma',{bilirubin:200,albumin:20}).secondary,/Grado ALBI 3/);
+});
+test('ALBI cero bilirrubina inválida (logaritmo)',()=>assert.throws(()=>calc('albi-grade-hepatocarcinoma',{bilirubin:0,albumin:40})));
+test('Siete módulos tienen referencia y campos definidos',()=>{
+ const slugs=['indice-balthazar-ctsi-pancreatitis','mctsi-pancreatitis-mortele','haps-score-pancreatitis-leve','brecha-osmotica-fecal','score-eckardt-acalasia','apri-indice-fibrosis-hepatica','albi-grade-hepatocarcinoma'];
+ for(const slug of slugs){assert.ok(EXPANDED_V27[slug].inputs.length>=2);assert.match(EXPANDED_V27[slug].source,/^https:\/\//);}
+});

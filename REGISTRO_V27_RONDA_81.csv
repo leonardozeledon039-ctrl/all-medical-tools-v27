@@ -1,0 +1,82 @@
+﻿slug,resultado,motor,motivo
+clasificacion-chicago-motilidad-esofagica,IMPLEMENTADO_PENDIENTE_VALIDACION_CLINICA,recoveredV27BB.ts,"Algoritmo programado, probado y con referencia; falta revisión clínica, editorial y legal"
+indice-demeester-phmetria-esofagica,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+score-kess-estrenimiento,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+nomograma-hartford-aminoglucosidos,BLOQUEADO_NOINDEX,sin_motor,"Nomograma Hartford solo aplica a aminoglucósido concreto, dosis extendida y condiciones de farmacocinética definidas; hace falta protocolo local, hora exacta de extracción y exclusiones (embarazo, ascitis, función renal inestable, etc.). No usar en cualquier régimen."
+profilaxis-antibiotica-quirurgica,BLOQUEADO_NOINDEX,sin_motor,"La profilaxis varía por procedimiento, colonización, alergias, peso, resistencia local, momento de incisión, duración y redosis; no existe una pauta universal de medicamento y mg/kg."
+score-pronostico-meningitis-bacteriana,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+score-prediccion-recurrencia-cdi,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+prediccion-bacteriemia-itu-febril,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+riesgo-pseudomonas-bronquiectasias,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+riesgo-neumonia-aspiracion-marik,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+prediccion-enterobacterias-carbapenemasas,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+toxicidad-anfotericina-b,BLOQUEADO_NOINDEX,sin_motor,No se ha conseguido verificar por completo el algoritmo y su aplicabilidad actual.
+score-caprini-tromboprofilaxis-quirurgica,IMPLEMENTADO_PENDIENTE_VALIDACION_CLINICA,recoveredV27BB.ts,"Algoritmo programado, probado y con referencia; falta revisión clínica, editorial y legal"
+escala-sangrado-pti-itp,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+sobrecarga-hierro-quelacion,BLOQUEADO_NOINDEX,sin_motor,"Quelación requiere elegir fármaco, ferritina seriada, hierro hepático/cardiaco, función renal/hepática y comorbilidades. No hay una dosis universal derivada de una sola variable."
+potasio-corregido-cetoacidosis,BLOQUEADO_NOINDEX,sin_motor,"No se identifica una corrección universal y clínicamente segura del potasio sérico en cetoacidosis. El manejo depende de medición seriada, ECG, función renal, diuresis, insulina y protocolo."
+frax-riesgo-fractura-osteoporosis,BLOQUEADO_NOINDEX,sin_motor,FRAX requiere modelo regional autorizado; no se debe reemplazar por un riesgo genérico.
+dosis-levotiroxina-peso-etiologia,BLOQUEADO_NOINDEX,sin_motor,"La dosis inicial de levotiroxina depende de etiología, edad, peso adecuado, cardiopatía, TSH, embarazos, absorción y otros fármacos. Falta motor que distinga poblaciones sin extrapolar 1,6 µg/kg a todos."
+titulacion-insulina-basal-treat-to-target,BLOQUEADO_NOINDEX,sin_motor,"La titulación necesita esquema concreto, registros de glucosa, hipoglucemias, tipo de insulina, objetivos individuales y protocolo validado. Un algoritmo genérico no es seguro."
+relacion-insulina-glucosa-insulinoma,BLOQUEADO_NOINDEX,sin_motor,"La relación aislada insulina/glucosa no diagnostica insulinoma; requiere evaluación bioquímica durante hipoglucemia documentada (insulina, péptido C, proinsulina, cetonas y fármacos)."
+curvas-fenton-prematuros,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+nomograma-bhutani-ictericia-neonatal,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+umbrales-fototerapia-aap-2022,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+percentiles-presion-arterial-pediatrica-aap,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+score-cas-asma-pediatrico,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+imc-pediatrico-z-score,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+score-crib-ii-prematuros,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+score-pops-triage-pediatrico,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+protocolo-sulfato-magnesio-zuspan,BLOQUEADO_NOINDEX,sin_motor,"Sulfato de magnesio en eclampsia requiere vía de infusión, producto, función renal, reflejos, respiración, magnesemia y monitorización institucional; riesgo de toxicidad y paro respiratorio."
+escala-depresion-posparto-edimburgo,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+regla-parikh-wahl-fpp,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+dosis-gammaglobulina-anti-d,BLOQUEADO_NOINDEX,sin_motor,"El producto anti-D, su indicación (obstétrica vs ITP), momento gestacional, cuantificación de hemorragia fetomaterna y guía regional difieren; no intercambiar dosis ni unidades."
+criterios-metotrexato-ectopico,BLOQUEADO_NOINDEX,sin_motor,"Elegibilidad de metotrexato para embarazo ectópico requiere estabilidad clínica, β-hCG, ecografía, contraindicaciones, laboratorio y seguimiento; no es una sola fórmula de dosis."
+score-tromboembolismo-cirugia-bariatrica,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+dosis-maxima-anestesicos-locales,BLOQUEADO_NOINDEX,sin_motor,"No hay una dosis máxima única para todos los anestésicos locales: cambian sal, formulación, mezcla, sitio de infiltración, epinefrina, peso y absorción; riesgo de toxicidad sistémica LAST."
+rescate-lipidico-last-anestesicos-locales,BLOQUEADO_NOINDEX,sin_motor,"Emulsión lipídica para LAST pertenece a protocolo de reanimación especializado con escalamiento, dosis máximas y equipo disponible; debe cotejarse con la lista ASRA vigente y entrenamiento."
+rescate-opioides-dolor-irruptivo,BLOQUEADO_NOINDEX,sin_motor,"La dosis de rescate depende de tolerancia, opioide, vía, formulación, función orgánica y exposición basal. No es seguro inferir rescate a partir de una equivalencia universal de opioides."
+conversion-morfina-oral-sc-iv,BLOQUEADO_NOINDEX,sin_motor,No se ha conseguido verificar por completo el algoritmo y su aplicabilidad actual.
+obstruccion-intestinal-maligna-paliativa,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+score-crash-toxicidad-quimioterapia,IMPLEMENTADO_PENDIENTE_VALIDACION_CLINICA,recoveredV27BB.ts,"Algoritmo programado, probado y con referencia; falta revisión clínica, editorial y legal"
+score-ds-gpa-especifico-tumor,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+score-compresion-medular-maligna,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+bvas-v3-vasculitis-sistemica,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+cdasi-dermatomiositis-cutanea,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+sdi-slicc-acr-dano-lupus,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+columbia-suicide-c-ssrs-cribado,BLOQUEADO_NOINDEX,sin_motor,La evaluación de riesgo suicida requiere entrevista validada y manejo profesional; no debe generar un diagnóstico automático.
+escala-sad-persons-suicidio,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+sad-persons-modificado,BLOQUEADO_NOINDEX,sin_motor,"No existe una única versión universal validada del SAD PERSONS modificado; además, su rendimiento para predicción individual es limitado."
+inventario-depresion-beck-bdi-ii,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+asrs-v1-tdah-adultos,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+sindrome-neuroleptico-maligno-gravedad,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+ajuste-farmacos-intervalos-aclaramiento,BLOQUEADO_NOINDEX,sin_motor,No se ha conseguido verificar por completo el algoritmo y su aplicabilidad actual.
+aclaramiento-dosis-litio,BLOQUEADO_NOINDEX,sin_motor,"El litio exige mediciones seriadas a tiempo correcto, función renal, interacciones y valoración toxicológica; una dosis basada solo en aclaramiento puede causar toxicidad grave."
+nomograma-done-salicilatos,BLOQUEADO_NOINDEX,sin_motor,El nomograma de Done no es fiable para interpretar concentraciones de salicilato en intoxicación aguda o crónica. Se preserva como ficha histórica sin cálculo.
+alcalinizacion-urinaria-bicarbonato,BLOQUEADO_NOINDEX,sin_motor,"Alcalinización urinaria con bicarbonato requiere protocolo de intoxicaciones, potasio, estado de volumen, pH arterial/urinario y seguimiento estrecho; no ofrecer un bolo o goteo automático."
+protocolo-snap-n-acetilcisteina,BLOQUEADO_NOINDEX,sin_motor,"El protocolo SNAP (dos bolsas) depende de elegibilidad, diluyente, normas regionales y controles temporales. No se debe transformar la pauta de 3 bolsas de NAC en SNAP sin validar su documento original."
+terapia-hiet-sobredosis-betabloqueantes,BLOQUEADO_NOINDEX,sin_motor,"Insulina a altas dosis en intoxicación por betabloqueantes es terapia intensiva con glucosa/potasio seriados, accesos e infusiones personalizadas; peligro de hipoglucemia e hipopotasemia."
+atropina-pralidoxima-organofosforados,BLOQUEADO_NOINDEX,sin_motor,"Atropinización y pralidoxima se titulan a respuesta clínica y tipo de organofosforado, con soporte de vía aérea. Esquemas cambian por protocolo y edad; no fórmula genérica única."
+flumazenil-sobredosis-benzodiacepinas,BLOQUEADO_NOINDEX,sin_motor,Flumazenil puede precipitar convulsiones o abstinencia en dependencia a benzodiacepinas y coingesta proconvulsivante. Requiere evaluación toxicológica y criterios de exclusión.
+corticoides-inhalados-equivalencia,BLOQUEADO_NOINDEX,sin_motor,No se ha conseguido verificar por completo el algoritmo y su aplicabilidad actual.
+mna-evaluacion-nutricional-geriatrica,BLOQUEADO_NOINDEX,sin_motor,Cuestionario MNA: se necesita la versión oficial y los permisos aplicables antes de reproducir sus preguntas.
+criterios-beers-farmacos-inapropiados,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+criterios-stopp-start-v3-geriatria,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+correccion-presion-intraocular-paquimetria,BLOQUEADO_NOINDEX,sin_motor,No existe una fórmula universal de corrección de presión intraocular por paquimetría que permita un resultado clínico fiable.
+indice-gravedad-epistaxis-coakley,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+formula-hoffer-q-lente-intraocular,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+formula-srk-t-lente-intraocular,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+ikdc-subjetivo-rodilla,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+knee-society-score-kss,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+bicarbonato-reanimacion-paro-cardiaco,BLOQUEADO_NOINDEX,sin_motor,Bicarbonato no es uso rutinario en paro cardíaco; depende de causas específicas y algoritmos de reanimación actualizados. No es seguro dar una dosis universal.
+score-viena-recurrencia-etv,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+reversion-andexanet-alfa-apixaban-rivaroxaban,BLOQUEADO_NOINDEX,sin_motor,Alerta FDA 22/12/2025: aumento de tromboembolias graves/fatales y finalización de ventas en EE. UU. de Andexxa. No ofrecer calculadora automática; revisar disponibilidad y alternativas en la jurisdicción con hematología.
+algoritmo-acls-paro-cardiaco,BLOQUEADO_NOINDEX,sin_motor,"Los algoritmos AHA 2025 son protocolos asistenciales actualizables, no scores reducibles a un número. Consultar la versión oficial."
+algoritmo-acls-taquicardias,BLOQUEADO_NOINDEX,sin_motor,"Algoritmo AHA 2025: evaluación de estabilidad, QRS, ritmo y contexto; no implementar con un número automático."
+algoritmo-acls-bradicardias,BLOQUEADO_NOINDEX,sin_motor,Algoritmo AHA 2025: evaluación de estabilidad y causas reversibles; no implementar con un número automático.
+chant-score-pronostico-hic,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."
+escala-edss-esclerosis-multiple,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+moca-test-deterioro-cognitivo,BLOQUEADO_NOINDEX,sin_motor,"Instrumento MoCA: requiere respetar el control de versiones, formación y derechos del titular."
+cdr-clinical-dementia-rating,BLOQUEADO_NOINDEX,sin_motor,Hay que comprobar los derechos del cuestionario y obtener instrucciones originales de puntuación.
+emse-score-mortalidad-epilepsia,BLOQUEADO_NOINDEX,sin_motor,"Falta comprobar cada condición, exclusión y edición oficial del criterio clínico."
+score-pronostico-absceso-cerebral,BLOQUEADO_NOINDEX,sin_motor,"Faltan coeficientes, tablas o modelos originales con una licencia y versión verificadas."

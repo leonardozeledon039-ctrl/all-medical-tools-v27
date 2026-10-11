@@ -1,0 +1,1 @@
+Versión V27: 800 rutas; 412 motores específicos; 265 componentes React antiguos; 123 rutas genéricas. 469/469 casos V27 ejecutados y aprobados; 2091 pruebas de rechazo numérico. La compilación no se certificó por falta de dependencias; ninguna aprobación clínica ni ruta indexable. Consulte INFORME_V27_412_MOTORES_123_PENDIENTES.md.

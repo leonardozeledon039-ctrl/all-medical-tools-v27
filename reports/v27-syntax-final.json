@@ -1,0 +1,6 @@
+{
+  "checked": 177,
+  "syntaxErrors": 0,
+  "errors": [],
+  "limitation": "Syntax parsing only: full TypeScript checking and Vite production build require installing dependencies"
+}

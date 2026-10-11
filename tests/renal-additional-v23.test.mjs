@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { urine24h,cumulativeFluidBalance,urineAnionGap,urineProteinCreatinineRatio,urineAlbuminCreatinineRatio,creatininePercentChange } from '../src/calculators/renalAdditional.ts';
+test('diuresis extrapolada a 24h',()=>assert.equal(urine24h(600,12),1200));
+test('rechaza horas cero',()=>assert.equal(urine24h(200,0),null));
+test('balance acumulado',()=>assert.equal(cumulativeFluidBalance([{intake:1000,output:700},{intake:400,output:600}]),100));
+test('balance sin periodos',()=>assert.equal(cumulativeFluidBalance([]),null));
+test('brecha anionica urinaria',()=>assert.equal(urineAnionGap(40,20,70),-10));
+test('UPCR mg/g',()=>assert.equal(urineProteinCreatinineRatio(30,100),300));
+test('ACR mg/g',()=>assert.equal(urineAlbuminCreatinineRatio(30,100),30));
+test('variacion creatinina',()=>assert.equal(creatininePercentChange(1,1.5),50));
+test('rechaza creatinina cero',()=>assert.equal(urineProteinCreatinineRatio(30,0),null));
+test('rechaza infinito',()=>assert.equal(urineAnionGap(Infinity,1,2),null));

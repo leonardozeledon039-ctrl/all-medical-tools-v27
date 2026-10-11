@@ -1,0 +1,20 @@
+{
+  "audit": "AST React routing + executable V27 registry; does NOT validate clinical accuracy",
+  "total": 800,
+  "executableV27": 472,
+  "staticallyClaimedButNotRegistered": [],
+  "staticallyUnrecognized": [],
+  "explicitV27": 472,
+  "viaReact": 265,
+  "genericFallback": 63,
+  "genericByStatus": {
+    "published": 0,
+    "draft": 0,
+    "needs-review": 63,
+    "null": 0
+  },
+  "limitations": [
+    "Some custom component routes may use dynamic conditions missed by this static analysis.",
+    "Presence of a React component does not establish a correct clinical formula."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extractedEntries": 65,
+  "statuses": {
+    "published": 58,
+    "draft": 7,
+    "undefined": 0
+  },
+  "duplicateIds": [],
+  "duplicateSlugs": [],
+  "entriesMissingComponentId": [],
+  "note": "Static heuristic: source parsing does not prove component rendering or clinical accuracy."
+}

@@ -1,0 +1,534 @@
+{
+  "generatedAt": "2026-10-11T05:25:42.718Z",
+  "status": "STATIC_AUDIT_ONLY_NOT_CLINICAL_VALIDATION",
+  "batchEntries": [
+    {
+      "file": "batch10_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch11_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch12_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch13_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch14_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch15_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch16_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch17_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch18_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch19_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch1_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch20_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch21_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch22_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch23_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch24_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch25_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch26_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch27_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch28_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch29_entries.ts",
+      "entries": 25
+    },
+    {
+      "file": "batch2_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch30_entries.ts",
+      "entries": 9
+    },
+    {
+      "file": "batch3_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch4_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch5_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch6_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch7_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch8_entries.ts",
+      "entries": 0
+    },
+    {
+      "file": "batch9_entries.ts",
+      "entries": 0
+    }
+  ],
+  "staticInlineRoutes": 31,
+  "duplicateInlineRoutes": [],
+  "fallbackEnabled": true,
+  "approvedSEOCount": 0,
+  "calculatorFiles": 38,
+  "identifiersNotMentionedInRendererOrComponents": [
+    {
+      "file": "batch17_entries.ts",
+      "missingComponents": [
+        "tool-amt-775",
+        "tool-amt-776",
+        "tool-amt-777",
+        "tool-amt-778",
+        "tool-amt-779",
+        "tool-amt-781",
+        "tool-amt-783",
+        "tool-amt-784",
+        "tool-amt-785",
+        "tool-amt-786",
+        "tool-amt-787",
+        "tool-amt-788",
+        "tool-amt-789",
+        "tool-amt-790",
+        "tool-amt-792",
+        "tool-amt-793",
+        "tool-amt-794",
+        "tool-amt-795",
+        "tool-amt-796",
+        "tool-amt-797"
+      ]
+    },
+    {
+      "file": "batch18_entries.ts",
+      "missingComponents": [
+        "tool-amt-799",
+        "tool-amt-800",
+        "tool-amt-801",
+        "tool-amt-802",
+        "tool-amt-803",
+        "tool-amt-804",
+        "tool-amt-805",
+        "tool-amt-807",
+        "tool-amt-808",
+        "tool-amt-809",
+        "tool-amt-810",
+        "tool-amt-811",
+        "tool-amt-812",
+        "tool-amt-813",
+        "tool-amt-814",
+        "tool-amt-816",
+        "tool-amt-817",
+        "tool-amt-818",
+        "tool-amt-819",
+        "tool-amt-821",
+        "tool-amt-822"
+      ]
+    },
+    {
+      "file": "batch19_entries.ts",
+      "missingComponents": [
+        "tool-amt-823",
+        "tool-amt-824",
+        "tool-amt-825",
+        "tool-amt-826",
+        "tool-amt-827",
+        "tool-amt-828",
+        "tool-amt-829",
+        "tool-amt-830",
+        "tool-amt-831",
+        "tool-amt-832",
+        "tool-amt-833",
+        "tool-amt-834",
+        "tool-amt-835",
+        "tool-amt-836",
+        "tool-amt-837",
+        "tool-amt-838",
+        "tool-amt-839",
+        "tool-amt-840",
+        "tool-amt-841",
+        "tool-amt-842",
+        "tool-amt-843",
+        "tool-amt-844",
+        "tool-amt-845",
+        "tool-amt-846",
+        "tool-amt-847"
+      ]
+    },
+    {
+      "file": "batch20_entries.ts",
+      "missingComponents": [
+        "tool-amt-848",
+        "tool-amt-849",
+        "tool-amt-850",
+        "tool-amt-851",
+        "tool-amt-852",
+        "tool-amt-853",
+        "tool-amt-854",
+        "tool-amt-855",
+        "tool-amt-856",
+        "tool-amt-857",
+        "tool-amt-858",
+        "tool-amt-859",
+        "tool-amt-860",
+        "tool-amt-861",
+        "tool-amt-862",
+        "tool-amt-863",
+        "tool-amt-864",
+        "tool-amt-865",
+        "tool-amt-866",
+        "tool-amt-867",
+        "tool-amt-868",
+        "tool-amt-869",
+        "tool-amt-870",
+        "tool-amt-871",
+        "tool-amt-872"
+      ]
+    },
+    {
+      "file": "batch21_entries.ts",
+      "missingComponents": [
+        "tool-amt-873",
+        "tool-amt-874",
+        "tool-amt-875",
+        "tool-amt-876",
+        "tool-amt-877",
+        "tool-amt-878",
+        "tool-amt-879",
+        "tool-amt-880",
+        "tool-amt-881",
+        "tool-amt-882",
+        "tool-amt-883",
+        "tool-amt-884",
+        "tool-amt-885",
+        "tool-amt-886",
+        "tool-amt-887",
+        "tool-amt-888",
+        "tool-amt-889",
+        "tool-amt-890",
+        "tool-amt-891",
+        "tool-amt-892",
+        "tool-amt-893",
+        "tool-amt-894",
+        "tool-amt-895",
+        "tool-amt-896",
+        "tool-amt-897"
+      ]
+    },
+    {
+      "file": "batch22_entries.ts",
+      "missingComponents": [
+        "tool-amt-898",
+        "tool-amt-899",
+        "tool-amt-900",
+        "tool-amt-901",
+        "tool-amt-902",
+        "tool-amt-903",
+        "tool-amt-904",
+        "tool-amt-905",
+        "tool-amt-906",
+        "tool-amt-907",
+        "tool-amt-908",
+        "tool-amt-909",
+        "tool-amt-910",
+        "tool-amt-911",
+        "tool-amt-912",
+        "tool-amt-913",
+        "tool-amt-914",
+        "tool-amt-915",
+        "tool-amt-916",
+        "tool-amt-917",
+        "tool-amt-918",
+        "tool-amt-919",
+        "tool-amt-920",
+        "tool-amt-921",
+        "tool-amt-922"
+      ]
+    },
+    {
+      "file": "batch23_entries.ts",
+      "missingComponents": [
+        "tool-amt-923",
+        "tool-amt-924",
+        "tool-amt-925",
+        "tool-amt-926",
+        "tool-amt-927",
+        "tool-amt-928",
+        "tool-amt-929",
+        "tool-amt-930",
+        "tool-amt-931",
+        "tool-amt-932",
+        "tool-amt-933",
+        "tool-amt-934",
+        "tool-amt-935",
+        "tool-amt-936",
+        "tool-amt-937",
+        "tool-amt-938",
+        "tool-amt-939",
+        "tool-amt-940",
+        "tool-amt-941",
+        "tool-amt-942",
+        "tool-amt-943",
+        "tool-amt-944",
+        "tool-amt-945",
+        "tool-amt-946",
+        "tool-amt-947"
+      ]
+    },
+    {
+      "file": "batch24_entries.ts",
+      "missingComponents": [
+        "tool-amt-948",
+        "tool-amt-949",
+        "tool-amt-950",
+        "tool-amt-951",
+        "tool-amt-952",
+        "tool-amt-953",
+        "tool-amt-954",
+        "tool-amt-955",
+        "tool-amt-956",
+        "tool-amt-957",
+        "tool-amt-958",
+        "tool-amt-959",
+        "tool-amt-960",
+        "tool-amt-961",
+        "tool-amt-962",
+        "tool-amt-963",
+        "tool-amt-964",
+        "tool-amt-965",
+        "tool-amt-966",
+        "tool-amt-967",
+        "tool-amt-968",
+        "tool-amt-969",
+        "tool-amt-970",
+        "tool-amt-971",
+        "tool-amt-972"
+      ]
+    },
+    {
+      "file": "batch25_entries.ts",
+      "missingComponents": [
+        "tool-amt-973",
+        "tool-amt-974",
+        "tool-amt-975",
+        "tool-amt-976",
+        "tool-amt-977",
+        "tool-amt-978",
+        "tool-amt-979",
+        "tool-amt-980",
+        "tool-amt-981",
+        "tool-amt-982",
+        "tool-amt-983",
+        "tool-amt-984",
+        "tool-amt-985",
+        "tool-amt-986",
+        "tool-amt-987",
+        "tool-amt-988",
+        "tool-amt-989",
+        "tool-amt-990",
+        "tool-amt-991",
+        "tool-amt-992",
+        "tool-amt-993",
+        "tool-amt-994",
+        "tool-amt-995",
+        "tool-amt-996",
+        "tool-amt-997"
+      ]
+    },
+    {
+      "file": "batch26_entries.ts",
+      "missingComponents": [
+        "tool-amt-998",
+        "tool-amt-999",
+        "tool-amt-1000",
+        "tool-amt-1001",
+        "tool-amt-1002",
+        "tool-amt-1003",
+        "tool-amt-1004",
+        "tool-amt-1005",
+        "tool-amt-1006",
+        "tool-amt-1007",
+        "tool-amt-1008",
+        "tool-amt-1009",
+        "tool-amt-1010",
+        "tool-amt-1011",
+        "tool-amt-1012",
+        "tool-amt-1013",
+        "tool-amt-1014",
+        "tool-amt-1015",
+        "tool-amt-1016",
+        "tool-amt-1017",
+        "tool-amt-1018",
+        "tool-amt-1019",
+        "tool-amt-1020",
+        "tool-amt-1021",
+        "tool-amt-1022"
+      ]
+    },
+    {
+      "file": "batch27_entries.ts",
+      "missingComponents": [
+        "tool-amt-1023",
+        "tool-amt-1024",
+        "tool-amt-1025",
+        "tool-amt-1026",
+        "tool-amt-1027",
+        "tool-amt-1028",
+        "tool-amt-1029",
+        "tool-amt-1030",
+        "tool-amt-1031",
+        "tool-amt-1032",
+        "tool-amt-1033",
+        "tool-amt-1034",
+        "tool-amt-1035",
+        "tool-amt-1036",
+        "tool-amt-1037",
+        "tool-amt-1038",
+        "tool-amt-1039",
+        "tool-amt-1040",
+        "tool-amt-1041",
+        "tool-amt-1042",
+        "tool-amt-1043",
+        "tool-amt-1044",
+        "tool-amt-1045",
+        "tool-amt-1046",
+        "tool-amt-1047"
+      ]
+    },
+    {
+      "file": "batch28_entries.ts",
+      "missingComponents": [
+        "tool-amt-1048",
+        "tool-amt-1049",
+        "tool-amt-1050",
+        "tool-amt-1051",
+        "tool-amt-1052",
+        "tool-amt-1053",
+        "tool-amt-1054",
+        "tool-amt-1055",
+        "tool-amt-1056",
+        "tool-amt-1057",
+        "tool-amt-1058",
+        "tool-amt-1059",
+        "tool-amt-1060",
+        "tool-amt-1061",
+        "tool-amt-1062",
+        "tool-amt-1063",
+        "tool-amt-1064",
+        "tool-amt-1065",
+        "tool-amt-1066",
+        "tool-amt-1067",
+        "tool-amt-1068",
+        "tool-amt-1069",
+        "tool-amt-1070",
+        "tool-amt-1071",
+        "tool-amt-1072"
+      ]
+    },
+    {
+      "file": "batch29_entries.ts",
+      "missingComponents": [
+        "tool-amt-1073",
+        "tool-amt-1074",
+        "tool-amt-1075",
+        "tool-amt-1076",
+        "tool-amt-1077",
+        "tool-amt-1078",
+        "tool-amt-1079",
+        "tool-amt-1080",
+        "tool-amt-1081",
+        "tool-amt-1082",
+        "tool-amt-1083",
+        "tool-amt-1084",
+        "tool-amt-1085",
+        "tool-amt-1086",
+        "tool-amt-1087",
+        "tool-amt-1088",
+        "tool-amt-1089",
+        "tool-amt-1090",
+        "tool-amt-1091",
+        "tool-amt-1092",
+        "tool-amt-1093",
+        "tool-amt-1094",
+        "tool-amt-1095",
+        "tool-amt-1096",
+        "tool-amt-1097"
+      ]
+    },
+    {
+      "file": "batch30_entries.ts",
+      "missingComponents": [
+        "tool-amt-1098",
+        "tool-amt-1099",
+        "tool-amt-1100",
+        "tool-amt-1101",
+        "tool-amt-1102",
+        "tool-amt-1103",
+        "tool-amt-1104",
+        "tool-amt-1105",
+        "tool-amt-1106"
+      ]
+    }
+  ],
+  "limitations": [
+    "Static analysis cannot establish that all 800 tools calculate correctly.",
+    "An ID missing from source text does not prove absence of an algorithm; and an ID present does not prove correctness.",
+    "Run independent reference-case tests for every calculator before publication.",
+    "No approved routes means calculator pages are noindex in SEOHead."
+  ]
+}
